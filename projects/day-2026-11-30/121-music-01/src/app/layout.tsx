@@ -1,0 +1,15 @@
+import type { Metadata } from 'next';
+import './globals.css';
+
+export const metadata: Metadata = {
+  title: "아침 플레이리스트 공유 사이트",
+  description: "아침에 듣기 좋은 플레이리스트를 공유하고, 플레이리스트 이름으로 검색할 수 있다. 방문자가 플레이리스트에 좋아요를 누를 수 있다.",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="ko">
+      <body className="min-h-screen bg-zinc-950 text-zinc-100 antialiased">{children}</body>
+    </html>
+  );
+}
