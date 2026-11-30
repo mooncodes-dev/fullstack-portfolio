@@ -20999,5 +20999,6415 @@
   "label": "날씨 기록",
   "day": 7,
   "date": "2026-11-28"
+ },
+ {
+  "num": 1401,
+  "title": "나의 고향 음식 소개 페이지",
+  "desc": "고향의 대표 음식과 맛집을 소개하고, 음식 이름으로 검색할 수 있다. 방문자가 음식에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/001-intro-01",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1402,
+  "title": "나의 첫 자취방 소개 페이지",
+  "desc": "첫 자취방의 인테리어와 생활 꿀팁을 소개하고, 꿀팁을 추가·수정·삭제할 수 있다. 방문자가 인테리어 사진에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-29/002-intro-02",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1403,
+  "title": "나의 앵무새 키우기 소개 페이지",
+  "desc": "키우는 앵무새의 일상과 말 배우기를 소개하고, 앵무새 사진을 파일로 업로드할 수 있다. 방문자가 일상에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/003-intro-03",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1404,
+  "title": "나의 전통주 빚기 소개 페이지",
+  "desc": "직접 빚는 전통주와 발효 과정을 소개하고, 회원가입과 로그인으로 나만의 빚기 기록을 관리할 수 있다. 술 이름으로 검색할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/004-intro-04",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1405,
+  "title": "나의 서핑 입문 소개 페이지",
+  "desc": "서핑 입문 과정과 파도 타는 법을 소개하고, 연습 기록을 추가·수정·삭제할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-29/005-intro-05",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1406,
+  "title": "나의 스쿠버다이빙 도전 소개 페이지",
+  "desc": "스쿠버다이빙 도전기와 다이빙 포인트를 소개하고, 다이빙 사진을 파일로 업로드할 수 있다. 포인트 이름으로 검색할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/006-intro-06",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1407,
+  "title": "나의 승마 취미 소개 페이지",
+  "desc": "승마 레슨과 말과의 교감을 소개하고, 회원가입과 로그인으로 나만의 승마 기록을 관리할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/007-intro-07",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1408,
+  "title": "나의 타로 카드 소개 페이지",
+  "desc": "모은 타로 카드와 카드별 의미를 소개하고, 카드 이름으로 검색할 수 있다. 방문자가 카드 해석에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/008-intro-08",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1409,
+  "title": "나의 아침 명상 소개 페이지",
+  "desc": "아침 명상 습관과 명상법을 소개하고, 명상 기록을 추가·수정·삭제할 수 있다. 방문자가 명상법에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments"
+  ],
+  "folder": "day-2026-11-29/009-intro-09",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1410,
+  "title": "나의 주말 농장 체험 소개 페이지",
+  "desc": "주말 농장 체험과 수확물을 소개하고, 체험 사진을 파일로 업로드할 수 있다. 방문자가 수확물에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/010-intro-10",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1411,
+  "title": "나의 필름 카메라 소개 페이지",
+  "desc": "모은 필름 카메라와 촬영법을 소개하고, 회원가입과 로그인으로 나만의 카메라 목록을 관리할 수 있다. 카메라 이름으로 검색할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/011-intro-11",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1412,
+  "title": "나의 밤거리 사진 산책 소개 페이지",
+  "desc": "야간 사진 촬영 장소와 촬영 팁을 소개하고, 방문자가 사진에 댓글과 좋아요를 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/012-intro-12",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1413,
+  "title": "나의 철도 여행 취미 소개 페이지",
+  "desc": "타본 철도 노선과 기차 여행을 소개하고, 노선을 추가·수정·삭제할 수 있다. 노선 이름으로 검색할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "search"
+  ],
+  "folder": "day-2026-11-29/013-intro-13",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1414,
+  "title": "나의 커피 원두 로스팅 소개 페이지",
+  "desc": "직접 로스팅한 원두와 추출법을 소개하고, 회원가입과 로그인으로 나만의 로스팅 기록을 관리할 수 있다. 원두 이름으로 검색할 수 있다. 원두 사진을 파일로 업로드할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/014-intro-14",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1415,
+  "title": "나의 수제 비누 만들기 소개 페이지",
+  "desc": "직접 만든 비누와 재료를 소개하고, 비누 이름으로 검색할 수 있다. 방문자가 비누에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/015-intro-15",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1416,
+  "title": "나의 연극 관람 기록 소개 페이지",
+  "desc": "관람한 연극과 공연 후기를 소개하고, 후기를 추가·수정·삭제할 수 있다. 방문자가 후기에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "comments"
+  ],
+  "folder": "day-2026-11-29/016-intro-16",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1417,
+  "title": "나의 애니메이션 감상 소개 페이지",
+  "desc": "좋아하는 애니메이션과 명장면을 소개하고, 작품 제목으로 검색할 수 있다. 방문자가 작품에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/017-intro-17",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1418,
+  "title": "나의 추리 소설 독서 소개 페이지",
+  "desc": "읽은 추리 소설과 범인 추리 노트를 소개하고, 회원가입과 로그인으로 나만의 독서 기록을 관리할 수 있다. 방문자가 소설에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/018-intro-18",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1419,
+  "title": "나의 스노보드 입문 소개 페이지",
+  "desc": "스노보드 입문 과정과 슬로프를 소개하고, 라이딩 사진을 파일로 업로드할 수 있다. 슬로프 이름으로 검색할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/019-intro-19",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1420,
+  "title": "나의 소소한 일상 기록 소개 플랫폼",
+  "desc": "여러 사람의 소소한 일상 기록을 함께 모으고, 제목으로 기록을 검색할 수 있다. 관리자가 기록을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/020-intro-20",
+  "resource": "entries",
+  "label": "항목",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1421,
+  "title": "나의 새벽 시장 탐방 블로그",
+  "desc": "새벽 시장의 풍경과 먹거리를 기록하고, 시장 이름으로 글을 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/021-blog-01",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1422,
+  "title": "나의 서점 탐방 블로그",
+  "desc": "다녀온 서점과 책 구경을 기록하고, 서점 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/022-blog-02",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1423,
+  "title": "나의 야간 사진 산책 블로그",
+  "desc": "밤에 찍은 사진과 산책 코스를 기록하고, 방문자가 글에 댓글과 좋아요를 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/023-blog-03",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1424,
+  "title": "나의 중고 서점 탐방 블로그",
+  "desc": "중고 서점에서 건진 책과 가격을 기록하고, 회원가입과 로그인으로 나만의 탐방 글을 관리할 수 있다. 책 제목으로 글을 검색할 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/024-blog-04",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1425,
+  "title": "나의 수제 청 담그기 블로그",
+  "desc": "직접 담그는 과일청과 발효 과정을 기록하고, 청을 추가·수정·삭제할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "comments"
+  ],
+  "folder": "day-2026-11-29/025-blog-05",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1426,
+  "title": "나의 철도 여행 기록 블로그",
+  "desc": "기차로 다닌 여행지와 차창 풍경을 기록하고, 기차역 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/026-blog-06",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1427,
+  "title": "나의 전통 시장 먹거리 블로그",
+  "desc": "전통 시장의 먹거리와 가게를 기록하고, 음식 이름으로 글을 검색할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/027-blog-07",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1428,
+  "title": "나의 자전거 정비 일지 블로그",
+  "desc": "자전거 정비와 부품 교체 과정을 기록하고, 회원가입과 로그인으로 나만의 정비 글을 관리할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/028-blog-08",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1429,
+  "title": "나의 홈오피스 꾸미기 블로그",
+  "desc": "집 사무실 꾸미기와 책상 배치를 기록하고, 사진을 파일로 업로드할 수 있다. 용품 이름으로 글을 검색할 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/029-blog-09",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1430,
+  "title": "나의 주말 낚시 기록 블로그",
+  "desc": "주말 낚시터와 조과를 기록하고, 낚시 기록을 추가·수정·삭제할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-29/030-blog-10",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1431,
+  "title": "나의 와인 테이스팅 기록 블로그",
+  "desc": "마셔본 와인과 테이스팅 노트를 기록하고, 회원가입과 로그인으로 나만의 테이스팅 글을 관리할 수 있다. 와인 이름으로 글을 검색할 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/031-blog-11",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1432,
+  "title": "나의 커피 원두 탐방 블로그",
+  "desc": "맛본 원두와 로스터리 카페를 기록하고, 원두 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/032-blog-12",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1433,
+  "title": "나의 도시 탐험 사진 블로그",
+  "desc": "도시의 골목과 숨은 장소를 사진으로 기록하고, 장소 이름으로 글을 검색할 수 있다. 방문자가 사진에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/033-blog-13",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1434,
+  "title": "나의 스케치북 여행 블로그",
+  "desc": "여행지에서 그린 스케치와 풍경을 기록하고, 스케치 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/034-blog-14",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1435,
+  "title": "나의 반려동물 간식 만들기 블로그",
+  "desc": "반려동물을 위해 직접 만드는 간식 레시피를 기록하고, 회원가입과 로그인으로 나만의 간식 글을 관리할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/035-blog-15",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1436,
+  "title": "나의 집밥 반찬 연구 블로그",
+  "desc": "집밥 반찬의 레시피와 맛 조절법을 연구하고, 반찬 이름으로 글을 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/036-blog-16",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1437,
+  "title": "나의 아침 수영 기록 블로그",
+  "desc": "아침 수영 거리와 기록을 정리하고, 수영 기록을 추가·수정·삭제할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-29/037-blog-17",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1438,
+  "title": "나의 고궁 산책 블로그",
+  "desc": "고궁의 계절 풍경과 산책 코스를 기록하고, 장소 이름으로 글을 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/038-blog-18",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1439,
+  "title": "나의 드론 촬영 일지 블로그",
+  "desc": "드론으로 찍은 풍경과 촬영 장소를 기록하고, 드론 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/039-blog-19",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1440,
+  "title": "세대를 잇는 일상 블로그 플랫폼",
+  "desc": "여러 세대의 일상을 함께 기록하고, 세대별로 글을 검색할 수 있다. 관리자가 글을 승인하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/040-blog-20",
+  "resource": "posts",
+  "label": "글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1441,
+  "title": "조향사 포트폴리오",
+  "desc": "조향한 향수와 향 노트를 소개하고, 향수를 추가·수정·삭제할 수 있다. 방문자가 향수에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-29/041-portfolio-01",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1442,
+  "title": "떡 공예가 포트폴리오",
+  "desc": "만든 떡과 공예 작품을 소개하고, 작품 사진을 파일로 업로드할 수 있다. 방문자가 작품에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/042-portfolio-02",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1443,
+  "title": "가구 디자이너 포트폴리오",
+  "desc": "디자인한 가구와 제작 과정을 보여주고, 가구 이름으로 검색할 수 있다. 방문자가 가구에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/043-portfolio-03",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1444,
+  "title": "조명 디자이너 포트폴리오",
+  "desc": "디자인한 조명과 공간 연출을 소개하고, 회원가입과 로그인으로 나만의 조명 사례를 관리할 수 있다. 조명 이름으로 검색할 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/044-portfolio-04",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1445,
+  "title": "공연 의상 디자이너 포트폴리오",
+  "desc": "무대 의상과 캐릭터 디자인을 보여주고, 의상 사진을 파일로 업로드할 수 있다. 방문자가 의상에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/045-portfolio-05",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1446,
+  "title": "타투 아티스트 포트폴리오",
+  "desc": "작업한 타투 디자인과 스타일을 소개하고, 디자인 이름으로 검색할 수 있다. 방문자가 디자인에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/046-portfolio-06",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1447,
+  "title": "피부 관리사 포트폴리오",
+  "desc": "관리한 피부 사례와 관리법을 소개하고, 회원가입과 로그인으로 나만의 관리 사례를 관리할 수 있다. 방문자가 사례에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/047-portfolio-07",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1448,
+  "title": "반려동물 미용사 포트폴리오",
+  "desc": "미용해준 반려동물과 스타일을 소개하고, 미용 사진을 파일로 업로드할 수 있다. 방문자가 사진에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/048-portfolio-08",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1449,
+  "title": "정원사 포트폴리오",
+  "desc": "가꾼 정원과 식재 사례를 보여주고, 정원 이름으로 검색할 수 있다. 방문자가 정원에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/049-portfolio-09",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1450,
+  "title": "목공예가 포트폴리오",
+  "desc": "만든 목공예품과 제작 과정을 소개하고, 작품을 추가·수정·삭제할 수 있다. 방문자가 작품에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-29/050-portfolio-10",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1451,
+  "title": "금속공예가 포트폴리오",
+  "desc": "만든 금속공예품과 기법을 소개하고, 작품 사진을 파일로 업로드할 수 있다. 작품 이름으로 검색할 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/051-portfolio-11",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1452,
+  "title": "유리공예가 포트폴리오",
+  "desc": "만든 유리공예품과 색감을 소개하고, 회원가입과 로그인으로 나만의 작품을 관리할 수 있다. 방문자가 작품에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/052-portfolio-12",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1453,
+  "title": "섬유 예술가 포트폴리오",
+  "desc": "직물과 염색 작품을 모아 보여주고, 작품 이름으로 검색할 수 있다. 방문자가 작품에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/053-portfolio-13",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1454,
+  "title": "사진 복원 전문가 포트폴리오",
+  "desc": "복원한 옛 사진과 전후 비교를 보여주고, 사진을 파일로 업로드할 수 있다. 방문자가 사진에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/054-portfolio-14",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1455,
+  "title": "다큐멘터리 사진작가 포트폴리오",
+  "desc": "찍은 다큐멘터리 사진과 이야기를 소개하고, 주제 이름으로 검색할 수 있다. 방문자가 사진에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/055-portfolio-15",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1456,
+  "title": "푸드 칼럼니스트 포트폴리오",
+  "desc": "쓴 음식 칼럼과 맛집 탐방기를 소개하고, 회원가입과 로그인으로 나만의 칼럼을 관리할 수 있다. 방문자가 칼럼에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/056-portfolio-16",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1457,
+  "title": "여행 에세이 작가 포트폴리오",
+  "desc": "쓴 여행 에세이와 사진 글을 소개하고, 여행지 이름으로 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/057-portfolio-17",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1458,
+  "title": "방송 PD 포트폴리오",
+  "desc": "연출한 방송 프로그램과 기획안을 소개하고, 프로그램 사진을 파일로 업로드할 수 있다. 방문자가 프로그램에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/058-portfolio-18",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1459,
+  "title": "게임 음악 작곡가 포트폴리오",
+  "desc": "작곡한 게임 음악과 사운드트랙을 소개하고, 회원가입과 로그인으로 나만의 곡을 관리할 수 있다. 곡 제목으로 검색할 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/059-portfolio-19",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1460,
+  "title": "전통 공예가 포트폴리오 플랫폼",
+  "desc": "전통 공예가의 작품을 함께 보여주고, 작품 이름으로 검색할 수 있다. 관리자가 작품을 승인하고 공예가를 관리할 수 있다. 회원가입과 로그인으로 공예가를 구분한다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/060-portfolio-20",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1461,
+  "title": "비 오는 날 국물 요리 레시피 사이트",
+  "desc": "비 오는 날 먹기 좋은 국물 요리를 모으고, 요리 이름으로 레시피를 검색할 수 있다. 레시피는 추가·수정·삭제가 가능하다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/061-recipes-01",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1462,
+  "title": "명절 차례상 레시피 사이트",
+  "desc": "명절 차례상에 올리는 음식을 소개하고, 회원가입과 로그인으로 나만의 차례상 레시피를 관리할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/062-recipes-02",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1463,
+  "title": "등산용 보온 도시락 레시피 사이트",
+  "desc": "등산에 챙기기 좋은 보온 도시락을 소개하고, 도시락 사진을 파일로 업로드할 수 있다. 도시락 이름으로 검색할 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/063-recipes-03",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1464,
+  "title": "피크닉 샌드위치 레시피 사이트",
+  "desc": "소풍에 어울리는 샌드위치를 모으고, 방문자가 레시피에 댓글을 남길 수 있다. 샌드위치에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/064-recipes-04",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1465,
+  "title": "겨울철 따뜻한 음료 레시피 사이트",
+  "desc": "겨울에 마시기 좋은 따뜻한 음료를 소개하고, 음료 이름으로 검색할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/065-recipes-05",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1466,
+  "title": "여름철 냉면 레시피 사이트",
+  "desc": "여름에 먹는 냉면과 냉국수 레시피를 모으고, 회원가입과 로그인으로 나만의 냉면 레시피를 관리할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/066-recipes-06",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1467,
+  "title": "버섯 요리 레시피 사이트",
+  "desc": "버섯으로 만드는 요리를 소개하고, 요리 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/067-recipes-07",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1468,
+  "title": "감자 요리 레시피 사이트",
+  "desc": "감자로 만드는 다양한 요리를 모으고, 요리 이름으로 레시피를 검색할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/068-recipes-08",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1469,
+  "title": "고구마 간식 레시피 사이트",
+  "desc": "고구마로 만드는 간식을 소개하고, 간식을 추가·수정·삭제할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-29/069-recipes-09",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1470,
+  "title": "옥수수 요리 레시피 사이트",
+  "desc": "옥수수로 만드는 요리를 소개하고, 회원가입과 로그인으로 나만의 옥수수 레시피를 관리할 수 있다. 요리 이름으로 검색할 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/070-recipes-10",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1471,
+  "title": "두유 활용 레시피 사이트",
+  "desc": "두유로 만드는 음료와 요리를 모으고, 두유 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/071-recipes-11",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1472,
+  "title": "오트밀 아침 레시피 사이트",
+  "desc": "오트밀로 만드는 아침 식사를 소개하고, 요리 이름으로 검색할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/072-recipes-12",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1473,
+  "title": "그릭요거트 활용 레시피 사이트",
+  "desc": "그릭요거트로 만드는 요리와 디저트를 소개하고, 회원가입과 로그인으로 나만의 요거트 레시피를 관리할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/073-recipes-13",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1474,
+  "title": "유부초밥 레시피 사이트",
+  "desc": "유부초밥과 속재료를 소개하고, 초밥 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/074-recipes-14",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1475,
+  "title": "어묵 요리 레시피 사이트",
+  "desc": "어묵으로 만드는 요리를 모으고, 요리 이름으로 레시피를 검색할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/075-recipes-15",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1476,
+  "title": "순두부 요리 레시피 사이트",
+  "desc": "순두부로 만드는 찌개와 요리를 소개하고, 요리를 추가·수정·삭제할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-29/076-recipes-16",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1477,
+  "title": "콩나물 요리 레시피 사이트",
+  "desc": "콩나물로 만드는 반찬과 국을 소개하고, 회원가입과 로그인으로 나만의 콩나물 레시피를 관리할 수 있다. 요리 이름으로 검색할 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/077-recipes-17",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1478,
+  "title": "시금치 요리 레시피 사이트",
+  "desc": "시금치로 만드는 요리를 모으고, 요리 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/078-recipes-18",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1479,
+  "title": "단호박 요리 레시피 사이트",
+  "desc": "단호박으로 만드는 요리와 간식을 소개하고, 요리 이름으로 검색할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/079-recipes-19",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1480,
+  "title": "제철 식재료 레시피 공유 플랫폼",
+  "desc": "여러 사용자가 제철 식재료 레시피를 함께 올리고, 식재료로 레시피를 검색할 수 있다. 관리자가 레시피를 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 사용자를 구분한다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/080-recipes-20",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1481,
+  "title": "새벽 수영장 기록 페이지",
+  "desc": "새벽 수영 거리와 기록을 정리하고, 수영 기록을 추가·수정·삭제할 수 있다. 수영장 이름으로 검색할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/081-fitness-01",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1482,
+  "title": "직장인 점심 스트레칭 페이지",
+  "desc": "점심시간에 하는 스트레칭 루틴을 공유하고, 방문자가 루틴에 댓글을 남길 수 있다. 루틴에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/082-fitness-02",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1483,
+  "title": "출근길 계단 운동 페이지",
+  "desc": "출근길 계단 오르기 기록과 칼로리를 정리하고, 회원가입과 로그인으로 나만의 계단 기록을 관리할 수 있다. 건물 이름으로 검색할 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/083-fitness-03",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1484,
+  "title": "주말 가족 운동 페이지",
+  "desc": "가족과 함께 하는 주말 운동과 놀이를 기록하고, 운동 사진을 파일로 업로드할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/084-fitness-04",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1485,
+  "title": "반려견과 함께하는 산책 운동 페이지",
+  "desc": "반려견과의 산책 코스와 운동량을 기록하고, 코스 이름으로 검색할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/085-fitness-05",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1486,
+  "title": "임산부 수영 페이지",
+  "desc": "임산부를 위한 수영 루틴과 안전 수칙을 기록하고, 회원가입과 로그인으로 나만의 수영 기록을 관리할 수 있다. 방문자가 루틴에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/086-fitness-06",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1487,
+  "title": "시니어 걷기 모임 페이지",
+  "desc": "시니어 걷기 모임의 코스와 일정을 기록하고, 코스 이름으로 검색할 수 있다. 관리자가 모임 일정과 참여자를 관리할 수 있다. 회원가입과 로그인으로 모임 회원을 구분한다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/087-fitness-07",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1488,
+  "title": "어린이 줄넘기 챌린지 페이지",
+  "desc": "어린이 줄넘기 기록과 챌린지를 정리하고, 줄넘기 사진을 파일로 업로드할 수 있다. 날짜로 기록을 검색할 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/088-fitness-08",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1489,
+  "title": "청소년 체력 관리 페이지",
+  "desc": "청소년의 체력 훈련과 성장 기록을 정리하고, 회원가입과 로그인으로 나만의 체력 기록을 관리할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/089-fitness-09",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1490,
+  "title": "중년 근력 관리 페이지",
+  "desc": "중년을 위한 근력 운동과 관리법을 기록하고, 운동 이름으로 검색할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/090-fitness-10",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1491,
+  "title": "허리 건강 운동 페이지",
+  "desc": "허리 건강을 위한 운동과 자세를 정리하고, 운동 사진을 파일로 업로드할 수 있다. 방문자가 운동에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/091-fitness-11",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1492,
+  "title": "목 건강 스트레칭 페이지",
+  "desc": "목 건강을 위한 스트레칭과 습관을 기록하고, 회원가입과 로그인으로 나만의 스트레칭 기록을 관리할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/092-fitness-12",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1493,
+  "title": "눈 건강 운동 페이지",
+  "desc": "눈의 피로를 푸는 운동과 휴식법을 공유하고, 운동 이름으로 검색할 수 있다. 방문자가 운동에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/093-fitness-13",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1494,
+  "title": "손목 건강 운동 페이지",
+  "desc": "손목 건강을 위한 운동과 스트레칭을 정리하고, 운동을 추가·수정·삭제할 수 있다. 방문자가 운동에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments"
+  ],
+  "folder": "day-2026-11-29/094-fitness-14",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1495,
+  "title": "발 건강 걷기 페이지",
+  "desc": "발 건강을 위한 걷기법과 신발 정보를 기록하고, 걷기 사진을 파일로 업로드할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/095-fitness-15",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1496,
+  "title": "수면 전 스트레칭 페이지",
+  "desc": "잠들기 전 스트레칭 루틴과 수면 팁을 기록하고, 회원가입과 로그인으로 나만의 루틴을 관리할 수 있다. 루틴 이름으로 검색할 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/096-fitness-16",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1497,
+  "title": "사무실 의자 운동 페이지",
+  "desc": "사무실 의자에서 하는 운동을 공유하고, 방문자가 운동에 댓글을 남길 수 있다. 운동에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/097-fitness-17",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1498,
+  "title": "농구 슈팅 연습 기록 페이지",
+  "desc": "농구 슈팅 연습과 성공률을 기록하고, 연습 사진을 파일로 업로드할 수 있다. 날짜로 기록을 검색할 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/098-fitness-18",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1499,
+  "title": "배드민턴 스매시 연습 페이지",
+  "desc": "배드민턴 스매시 연습과 기술을 기록하고, 회원가입과 로그인으로 나만의 연습 기록을 관리할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/099-fitness-19",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1500,
+  "title": "직장인 건강 운동 종합 플랫폼",
+  "desc": "직장인의 건강 운동 기록을 한곳에서 관리하고, 운동 이름으로 검색할 수 있다. 관리자가 기록을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/100-fitness-20",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1501,
+  "title": "춘천 닭갈비 여행 페이지",
+  "desc": "춘천의 닭갈비 맛집과 여행 코스를 기록하고, 가게 이름으로 검색할 수 있다. 기록은 추가·수정·삭제가 가능하다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/101-travel-01",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1502,
+  "title": "통영 케이블카 여행 페이지",
+  "desc": "통영 케이블카와 미륵산 전망을 기록하고, 사진을 파일로 업로드할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/102-travel-02",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1503,
+  "title": "보성 녹차밭 여행 페이지",
+  "desc": "보성 녹차밭의 풍경과 차 체험을 기록하고, 회원가입과 로그인으로 나만의 여행 기록을 관리할 수 있다. 장소 이름으로 검색할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/103-travel-03",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1504,
+  "title": "하동 벚꽃 여행 페이지",
+  "desc": "하동의 벚꽃 명소와 봄 풍경을 기록하고, 방문자가 기록에 댓글을 남길 수 있다. 명소에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/104-travel-04",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1505,
+  "title": "고창 고인돌 여행 페이지",
+  "desc": "고창 고인돌 유적과 역사 이야기를 기록하고, 유적 사진을 파일로 업로드할 수 있다. 유적 이름으로 검색할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/105-travel-05",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1506,
+  "title": "영월 별마로 천문대 여행 페이지",
+  "desc": "영월 천문대의 별 관측과 체험을 기록하고, 회원가입과 로그인으로 나만의 여행 기록을 관리할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/106-travel-06",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1507,
+  "title": "정선 레일바이크 여행 페이지",
+  "desc": "정선 레일바이크 코스와 풍경을 기록하고, 코스 이름으로 검색할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/107-travel-07",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1508,
+  "title": "단양 패러글라이딩 여행 페이지",
+  "desc": "단양 패러글라이딩 체험과 하늘 풍경을 기록하고, 사진을 파일로 업로드할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/108-travel-08",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1509,
+  "title": "태안 안면도 여행 페이지",
+  "desc": "태안 안면도의 해변과 여행 코스를 기록하고, 장소 이름으로 검색할 수 있다. 관리자가 기록을 검수하고 여행자를 관리할 수 있다. 회원가입과 로그인으로 여행자를 구분한다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/109-travel-09",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1510,
+  "title": "변산반도 여행 페이지",
+  "desc": "변산반도의 해안과 절경을 기록하고, 장소 이름으로 검색할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/110-travel-10",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1511,
+  "title": "울진 금강송 숲 여행 페이지",
+  "desc": "울진 금강송 숲길과 산림 체험을 기록하고, 숲 사진을 파일로 업로드할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/111-travel-11",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1512,
+  "title": "삼척 해안 여행 페이지",
+  "desc": "삼척 해안의 절벽과 바다 풍경을 기록하고, 회원가입과 로그인으로 나만의 여행 기록을 관리할 수 있다. 장소 이름으로 검색할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/112-travel-12",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1513,
+  "title": "동해 묵호등대 여행 페이지",
+  "desc": "동해 묵호등대와 항구 풍경을 기록하고, 방문자가 기록에 댓글을 남길 수 있다. 장소에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/113-travel-13",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1514,
+  "title": "합천 해인사 여행 페이지",
+  "desc": "합천 해인사와 팔만대장경을 기록하고, 사찰 사진을 파일로 업로드할 수 있다. 장소 이름으로 검색할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/114-travel-14",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1515,
+  "title": "남원 광한루 여행 페이지",
+  "desc": "남원 광한루와 춘향 이야기를 기록하고, 회원가입과 로그인으로 나만의 여행 기록을 관리할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/115-travel-15",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1516,
+  "title": "순천 낙안읍성 여행 페이지",
+  "desc": "순천 낙안읍성의 초가와 민속을 기록하고, 장소 이름으로 검색할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/116-travel-16",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1517,
+  "title": "보령 대천 해수욕장 여행 페이지",
+  "desc": "보령 대천 해수욕장의 모래와 축제를 기록하고, 사진을 파일로 업로드할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/117-travel-17",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1518,
+  "title": "서천 갯벌 여행 페이지",
+  "desc": "서천 갯벌 체험과 해양 생물을 기록하고, 회원가입과 로그인으로 나만의 여행 기록을 관리할 수 있다. 장소 이름으로 검색할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/118-travel-18",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1519,
+  "title": "진도 토요민속 여행 페이지",
+  "desc": "진도 토요민속 공연과 문화를 기록하고, 방문자가 기록에 댓글을 남길 수 있다. 공연에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/119-travel-19",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1520,
+  "title": "국내 숨은 여행지 공유 플랫폼",
+  "desc": "여러 여행자의 숨은 여행지 기록을 함께 모으고, 지역 이름으로 기록을 검색할 수 있다. 관리자가 기록을 검수하고 여행자를 관리할 수 있다. 회원가입과 로그인으로 여행자를 구분한다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/120-travel-20",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1521,
+  "title": "첼로 연주곡 감상 페이지",
+  "desc": "좋아하는 첼로 연주곡과 연주자를 기록하고, 곡 제목으로 검색할 수 있다. 감상은 추가·수정·삭제가 가능하다. 방문자가 곡에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/121-music-01",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1522,
+  "title": "바이올린 연주곡 감상 페이지",
+  "desc": "좋아하는 바이올린 연주곡과 협주를 기록하고, 연주 사진을 파일로 업로드할 수 있다. 방문자가 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/122-music-02",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1523,
+  "title": "하프 연주곡 감상 페이지",
+  "desc": "좋아하는 하프 연주곡과 음색을 기록하고, 회원가입과 로그인으로 나만의 감상 목록을 관리할 수 있다. 곡 제목으로 검색할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/123-music-03",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1524,
+  "title": "색소폰 연주곡 감상 페이지",
+  "desc": "좋아하는 색소폰 연주곡과 재즈를 기록하고, 방문자가 곡에 댓글을 남길 수 있다. 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/124-music-04",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1525,
+  "title": "우쿨렐레 연습곡 페이지",
+  "desc": "우쿨렐레 연습곡과 코드 운지법을 기록하고, 곡 사진을 파일로 업로드할 수 있다. 곡 제목으로 검색할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/125-music-05",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1526,
+  "title": "하모니카 연주 기록 페이지",
+  "desc": "연습한 하모니카 곡과 연주법을 기록하고, 회원가입과 로그인으로 나만의 연주 기록을 관리할 수 있다. 방문자가 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/126-music-06",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1527,
+  "title": "오카리나 연주 기록 페이지",
+  "desc": "연습한 오카리나 곡과 음색을 기록하고, 곡 제목으로 검색할 수 있다. 방문자가 곡에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/127-music-07",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1528,
+  "title": "칼림바 연주 기록 페이지",
+  "desc": "연습한 칼림바 곡과 악보를 기록하고, 악보 사진을 파일로 업로드할 수 있다. 방문자가 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/128-music-08",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1529,
+  "title": "시티팝 감상 페이지",
+  "desc": "좋아하는 시티팝 곡과 분위기를 기록하고, 회원가입과 로그인으로 나만의 감상 목록을 관리할 수 있다. 곡 제목으로 검색할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/129-music-09",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1530,
+  "title": "로파이 음악 감상 페이지",
+  "desc": "좋아하는 로파이 음악과 작업용 플레이리스트를 공유하고, 방문자가 곡에 댓글을 남길 수 있다. 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/130-music-10",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1531,
+  "title": "뉴에이지 피아노 감상 페이지",
+  "desc": "좋아하는 뉴에이지 피아노 곡과 감성을 기록하고, 곡 제목으로 검색할 수 있다. 연주 사진을 파일로 업로드할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/131-music-11",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1532,
+  "title": "국악 감상 페이지",
+  "desc": "좋아하는 국악 곡과 악기를 기록하고, 회원가입과 로그인으로 나만의 감상 목록을 관리할 수 있다. 방문자가 곡에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/132-music-12",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1533,
+  "title": "판소리 감상 페이지",
+  "desc": "좋아하는 판소리 대목과 소리꾼을 기록하고, 대목 이름으로 검색할 수 있다. 방문자가 대목에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/133-music-13",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1534,
+  "title": "풍물놀이 음악 감상 페이지",
+  "desc": "풍물놀이 장단과 공연을 기록하고, 공연 사진을 파일로 업로드할 수 있다. 방문자가 공연에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/134-music-14",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1535,
+  "title": "동요 작곡 기록 페이지",
+  "desc": "직접 지은 동요와 가사를 공유하고, 회원가입과 로그인으로 나만의 작곡 기록을 관리할 수 있다. 방문자가 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/135-music-15",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1536,
+  "title": "드라마 삽입곡 감상 페이지",
+  "desc": "드라마 삽입곡과 명장면을 함께 감상하고, 드라마 제목으로 검색할 수 있다. 방문자가 곡에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/136-music-16",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1537,
+  "title": "웹툰 OST 감상 페이지",
+  "desc": "웹툰 OST와 웹툰 장면을 함께 감상하고, OST 사진을 파일로 업로드할 수 있다. 방문자가 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/137-music-17",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1538,
+  "title": "합창곡 감상 페이지",
+  "desc": "좋아하는 합창곡과 합창단을 기록하고, 회원가입과 로그인으로 나만의 감상 목록을 관리할 수 있다. 곡 제목으로 검색할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/138-music-18",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1539,
+  "title": "7080 추억의 가요 감상 페이지",
+  "desc": "7080년대 추억의 가요와 가수를 기록하고, 방문자가 곡에 댓글을 남길 수 있다. 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/139-music-19",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1540,
+  "title": "악기별 연주곡 종합 공유 플랫폼",
+  "desc": "여러 사용자의 악기별 연주곡을 함께 모으고, 악기 이름으로 곡을 검색할 수 있다. 관리자가 곡을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/140-music-20",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1541,
+  "title": "와인 테이스팅 포럼",
+  "desc": "와인 테이스팅 경험과 추천을 토론하고, 와인 이름으로 글을 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/141-forum-01",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1542,
+  "title": "커피 원두 포럼",
+  "desc": "커피 원두와 추출법을 토론하고, 회원가입과 로그인으로 나만의 글을 관리할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/142-forum-02",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1543,
+  "title": "수제 맥주 포럼",
+  "desc": "직접 만든 맥주와 양조법을 공유하고, 맥주 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/143-forum-03",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1544,
+  "title": "전통주 포럼",
+  "desc": "전통주의 종류와 빚는 법을 토론하고, 술 이름으로 글을 검색할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/144-forum-04",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1545,
+  "title": "낚시 포럼",
+  "desc": "낚시터 정보와 조과를 공유하고, 회원가입과 로그인으로 나만의 글을 관리할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/145-forum-05",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1546,
+  "title": "서핑 포럼",
+  "desc": "서핑 포인트와 파도 정보를 토론하고, 서핑 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/146-forum-06",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1547,
+  "title": "스노보드 포럼",
+  "desc": "스노보드 슬로프와 장비 정보를 토론하고, 슬로프 이름으로 글을 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/147-forum-07",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1548,
+  "title": "볼더링 포럼",
+  "desc": "볼더링 코스와 난이도를 토론하고, 방문자가 글에 좋아요를 누를 수 있다. 관리자가 게시글을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "likes",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/148-forum-08",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1549,
+  "title": "러닝화 포럼",
+  "desc": "러닝화의 착용감과 추천을 공유하고, 신발 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/149-forum-09",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1550,
+  "title": "캠핑카 포럼",
+  "desc": "캠핑카 여행과 주차 정보를 토론하고, 장소 이름으로 글을 검색할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/150-forum-10",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1551,
+  "title": "전기자전거 포럼",
+  "desc": "전기자전거의 주행거리와 정비를 토론하고, 회원가입과 로그인으로 나만의 글을 관리할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/151-forum-11",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1552,
+  "title": "드론 촬영 포럼",
+  "desc": "드론 촬영 기법과 장소를 공유하고, 드론 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/152-forum-12",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1553,
+  "title": "천체 사진 포럼",
+  "desc": "천체 사진과 촬영법을 공유하고, 사진 제목으로 검색할 수 있다. 관리자가 사진을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/153-forum-13",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1554,
+  "title": "타로 포럼",
+  "desc": "타로 카드 해석과 상담을 토론하고, 회원가입과 로그인으로 나만의 글을 관리할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/154-forum-14",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1555,
+  "title": "보드게임 포럼",
+  "desc": "보드게임의 룰과 전략을 토론하고, 게임 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/155-forum-15",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1556,
+  "title": "웹툰 포럼",
+  "desc": "웹툰의 줄거리와 작화를 토론하고, 작품 제목으로 글을 검색할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/156-forum-16",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1557,
+  "title": "애니메이션 포럼",
+  "desc": "애니메이션의 명장면과 작품을 토론하고, 회원가입과 로그인으로 나만의 글을 관리할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/157-forum-17",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1558,
+  "title": "뮤지컬 포럼",
+  "desc": "뮤지컬의 넘버와 공연 후기를 토론하고, 공연 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/158-forum-18",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1559,
+  "title": "연극 포럼",
+  "desc": "연극의 대본과 공연을 토론하고, 공연 제목으로 글을 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/159-forum-19",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1560,
+  "title": "지역별 취미 모임 종합 포럼 플랫폼",
+  "desc": "지역별 취미 모임의 토론방을 함께 운영하고, 지역 이름으로 토론방을 검색할 수 있다. 관리자가 글을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/160-forum-20",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1561,
+  "title": "수제 그래놀라 상점",
+  "desc": "직접 만든 그래놀라와 견과류를 판매하고, 상품 이름으로 검색할 수 있다. 상품은 추가·수정·삭제가 가능하다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/161-shop-01",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1562,
+  "title": "수제 피클 상점",
+  "desc": "직접 담근 피클과 절임류를 판매하고, 상품 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/162-shop-02",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1563,
+  "title": "수제 고추장 상점",
+  "desc": "직접 담근 고추장과 양념류를 판매하고, 회원가입과 로그인으로 나만의 주문을 관리할 수 있다. 상품 이름으로 검색할 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/163-shop-03",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1564,
+  "title": "수제 된장 상점",
+  "desc": "직접 담근 된장과 장류를 판매하고, 방문자가 상품에 댓글을 남길 수 있다. 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/164-shop-04",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1565,
+  "title": "수제 김치 상점",
+  "desc": "직접 담근 김치와 절임 반찬을 판매하고, 상품 사진을 파일로 업로드할 수 있다. 상품 이름으로 검색할 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/165-shop-05",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1566,
+  "title": "수제 떡 상점",
+  "desc": "직접 만든 떡과 한과류를 판매하고, 회원가입과 로그인으로 나만의 주문을 관리할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/166-shop-06",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1567,
+  "title": "수제 약과 상점",
+  "desc": "직접 만든 약과와 전통 과자를 판매하고, 상품 이름으로 검색할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/167-shop-07",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1568,
+  "title": "수제 한과 상점",
+  "desc": "직접 만든 한과와 전통 디저트를 판매하고, 상품 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/168-shop-08",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1569,
+  "title": "수제 청 상점",
+  "desc": "직접 담근 과일청과 시럽을 판매하고, 회원가입과 로그인으로 나만의 주문을 관리할 수 있다. 상품 이름으로 검색할 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/169-shop-09",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1570,
+  "title": "수제 식초 상점",
+  "desc": "직접 담근 식초와 발효 음료를 판매하고, 식초 사진을 파일로 업로드할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/170-shop-10",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1571,
+  "title": "수제 견과류 바 상점",
+  "desc": "직접 만든 견과류 바와 에너지바를 판매하고, 상품 이름으로 검색할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/171-shop-11",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1572,
+  "title": "수제 프로틴 볼 상점",
+  "desc": "직접 만든 프로틴 볼과 건강 간식을 판매하고, 회원가입과 로그인으로 나만의 주문을 관리할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/172-shop-12",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1573,
+  "title": "반려동물 의류 상점",
+  "desc": "반려동물용 의류와 계절 옷을 판매하고, 상품 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/173-shop-13",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1574,
+  "title": "반려동물 침대 상점",
+  "desc": "반려동물용 침대와 쿠션을 판매하고, 상품 이름으로 검색할 수 있다. 관리자가 상품을 검수하고 주문을 관리할 수 있다. 회원가입과 로그인으로 구매자를 구분한다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/174-shop-14",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1575,
+  "title": "수제 디퓨저 상점",
+  "desc": "직접 만든 디퓨저와 방향제를 판매하고, 회원가입과 로그인으로 나만의 주문을 관리할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/175-shop-15",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1576,
+  "title": "수제 룸스프레이 상점",
+  "desc": "직접 만든 룸스프레이와 향을 판매하고, 상품 사진을 파일로 업로드할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/176-shop-16",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1577,
+  "title": "수제 립밤 상점",
+  "desc": "직접 만든 립밤과 보습 제품을 판매하고, 상품 이름으로 검색할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/177-shop-17",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1578,
+  "title": "수제 핸드크림 상점",
+  "desc": "직접 만든 핸드크림과 보습제를 판매하고, 회원가입과 로그인으로 나만의 주문을 관리할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/178-shop-18",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1579,
+  "title": "수제 헤어 오일 상점",
+  "desc": "직접 만든 헤어 오일과 두피 제품을 판매하고, 상품 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/179-shop-19",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1580,
+  "title": "수제 식품 종합 상점 플랫폼",
+  "desc": "여러 판매자의 수제 식품을 함께 판매하고, 상품 이름으로 검색할 수 있다. 관리자가 상품을 검수하고 판매자를 관리할 수 있다. 회원가입과 로그인으로 판매자를 구분한다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/180-shop-20",
+  "resource": "products",
+  "label": "상품",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1581,
+  "title": "등굣길 날씨 기록 페이지",
+  "desc": "등굣길 날씨와 우천 대비를 기록하고, 지역 이름으로 검색할 수 있다. 기록은 추가·수정·삭제가 가능하다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/181-weather-01",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1582,
+  "title": "어린이집 등원 날씨 기록 페이지",
+  "desc": "어린이집 등원길 날씨와 옷차림을 기록하고, 등원 사진을 파일로 업로드할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/182-weather-02",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1583,
+  "title": "야간 근무 날씨 기록 페이지",
+  "desc": "야간 근무일의 날씨와 출퇴근 대비를 기록하고, 회원가입과 로그인으로 나만의 기록을 관리할 수 있다. 지역 이름으로 검색할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/183-weather-03",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1584,
+  "title": "새벽 배송 날씨 기록 페이지",
+  "desc": "새벽 배송일의 날씨와 도로 상황을 기록하고, 방문자가 기록에 댓글을 남길 수 있다. 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/184-weather-04",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1585,
+  "title": "텃밭 물주기 날씨 기록 페이지",
+  "desc": "텃밭 물주기에 좋은 날씨와 강수량을 기록하고, 텃밭 사진을 파일로 업로드할 수 있다. 날짜로 기록을 검색할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/185-weather-05",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1586,
+  "title": "세차 날씨 기록 페이지",
+  "desc": "세차하기 좋은 날씨와 먼지 예보를 기록하고, 회원가입과 로그인으로 나만의 기록을 관리할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/186-weather-06",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1587,
+  "title": "빨래 건조 날씨 기록 페이지",
+  "desc": "빨래 건조에 좋은 날씨와 습도를 기록하고, 지역 이름으로 검색할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/187-weather-07",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1588,
+  "title": "오토바이 출퇴근 날씨 기록 페이지",
+  "desc": "오토바이 출퇴근일의 날씨와 도로 상황을 기록하고, 사진을 파일로 업로드할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/188-weather-08",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1589,
+  "title": "마라톤 대회 날씨 기록 페이지",
+  "desc": "마라톤 대회의 날씨와 기온을 기록하고, 회원가입과 로그인으로 나만의 기록을 관리할 수 있다. 대회 이름으로 검색할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/189-weather-09",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1590,
+  "title": "축구장 잔디 날씨 기록 페이지",
+  "desc": "축구장 잔디 상태와 날씨를 기록하고, 경기장 이름으로 검색할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-29/190-weather-10",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1591,
+  "title": "야외 공연 날씨 기록 페이지",
+  "desc": "야외 공연일의 날씨와 우천 대비를 기록하고, 공연 사진을 파일로 업로드할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/191-weather-11",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1592,
+  "title": "글램핑 날씨 기록 페이지",
+  "desc": "글램핑장의 날씨와 밤 기온을 기록하고, 회원가입과 로그인으로 나만의 기록을 관리할 수 있다. 장소 이름으로 검색할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/192-weather-12",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1593,
+  "title": "서핑 날씨 기록 페이지",
+  "desc": "서핑하기 좋은 파도와 날씨를 기록하고, 방문자가 기록에 댓글을 남길 수 있다. 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "likes"
+  ],
+  "folder": "day-2026-11-29/193-weather-13",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1594,
+  "title": "스키장 설질 기록 페이지",
+  "desc": "스키장 설질과 적설량을 기록하고, 설질 사진을 파일로 업로드할 수 있다. 스키장 이름으로 검색할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "search",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/194-weather-14",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1595,
+  "title": "갯벌 체험 날씨 기록 페이지",
+  "desc": "갯벌 체험의 날씨와 조수 시간을 기록하고, 회원가입과 로그인으로 나만의 기록을 관리할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "comments"
+  ],
+  "folder": "day-2026-11-29/195-weather-15",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1596,
+  "title": "억새 명소 날씨 기록 페이지",
+  "desc": "억새 명소와 절정 시기를 기록하고, 명소 이름으로 검색할 수 있다. 관리자가 명소 기록을 검수하고 지역을 관리할 수 있다. 회원가입과 로그인으로 지역을 구분한다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/196-weather-16",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1597,
+  "title": "겨울 빙어낚시 날씨 기록 페이지",
+  "desc": "겨울 빙어낚시의 날씨와 얼음 상태를 기록하고, 낚시터 사진을 파일로 업로드할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-29/197-weather-17",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1598,
+  "title": "여름 계곡 물놀이 날씨 기록 페이지",
+  "desc": "여름 계곡 물놀이의 날씨와 수온을 기록하고, 회원가입과 로그인으로 나만의 기록을 관리할 수 있다. 장소 이름으로 검색할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-29/198-weather-18",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1599,
+  "title": "봄 소풍 날씨 기록 페이지",
+  "desc": "봄 소풍일의 날씨와 꽃 개화 소식을 기록하고, 장소 이름으로 검색할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-29/199-weather-19",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1600,
+  "title": "야외 활동 날씨 종합 공유 플랫폼",
+  "desc": "여러 지역의 야외 활동 날씨 기록을 한곳에서 보고, 지역 이름으로 기록을 검색할 수 있다. 관리자가 기록을 검수하고 지역을 관리할 수 있다. 회원가입과 로그인으로 지역을 구분한다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-29/200-weather-20",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 8,
+  "date": "2026-11-29"
+ },
+ {
+  "num": 1601,
+  "title": "나의 베이킹 도전 소개 페이지",
+  "desc": "직접 구운 빵과 케이크를 소개하고, 레시피 이름으로 검색할 수 있다. 방문자가 빵 사진에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/001-intro-01",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1602,
+  "title": "나의 자전거 여행 소개 페이지",
+  "desc": "자전거로 다닌 코스와 라이딩 기록을 소개하고, 코스 이름으로 검색할 수 있다. 방문자가 라이딩 기록에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/002-intro-02",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1603,
+  "title": "나의 텃밭 가꾸기 소개 페이지",
+  "desc": "텃밭에서 키우는 작물과 수확 일지를 소개하고, 작물 사진을 파일로 업로드할 수 있다. 방문자가 수확 일지에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/003-intro-03",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1604,
+  "title": "나의 별 관측 취미 소개 페이지",
+  "desc": "관측한 별자리와 천체 사진을 소개하고, 별자리 이름으로 검색할 수 있다. 회원가입과 로그인으로 나만의 관측 기록을 관리할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/004-intro-04",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1605,
+  "title": "나의 그림 일기 소개 페이지",
+  "desc": "매일 그린 그림 일기를 소개하고, 그림을 파일로 업로드할 수 있다. 방문자가 그림 일기에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/005-intro-05",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1606,
+  "title": "나의 기타 연습 소개 페이지",
+  "desc": "기타 연습 곡과 연주 영상을 소개하고, 곡 이름으로 검색할 수 있다. 방문자가 연습 기록에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/006-intro-06",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1607,
+  "title": "나의 도자기 만들기 소개 페이지",
+  "desc": "직접 빚은 도자기와 작업 과정을 소개하고, 도자기 사진을 파일로 업로드할 수 있다. 방문자가 작품에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/007-intro-07",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1608,
+  "title": "나의 마라톤 훈련 소개 페이지",
+  "desc": "마라톤 훈련 기록과 대회 참가기를 소개하고, 훈련 기록을 추가·수정·삭제할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-30/008-intro-08",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1609,
+  "title": "나의 영화 감상 노트 소개 페이지",
+  "desc": "본 영화와 감상 노트를 소개하고, 영화 제목으로 검색할 수 있다. 회원가입과 로그인으로 나만의 감상 기록을 관리할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/009-intro-09",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1610,
+  "title": "나의 수영 연습 소개 페이지",
+  "desc": "수영 영법 연습과 기록 향상을 소개하고, 연습 기록을 추가·수정·삭제할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments"
+  ],
+  "folder": "day-2026-11-30/010-intro-10",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1611,
+  "title": "나의 반려견 산책 소개 페이지",
+  "desc": "반려견과의 산책 코스와 사진을 소개하고, 산책 사진을 파일로 업로드할 수 있다. 방문자가 사진에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/011-intro-11",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1612,
+  "title": "나의 캠핑 기록 소개 페이지",
+  "desc": "다녀온 캠핑장과 캠핑 장비를 소개하고, 캠핑장 이름으로 검색할 수 있다. 방문자가 캠핑 기록에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/012-intro-12",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1613,
+  "title": "나의 보드게임 모임 소개 페이지",
+  "desc": "즐기는 보드게임과 모임 후기를 소개하고, 게임 이름으로 검색할 수 있다. 회원가입과 로그인으로 모임 기록을 관리할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/013-intro-13",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1614,
+  "title": "나의 향수 컬렉션 소개 페이지",
+  "desc": "모은 향수와 향 설명을 소개하고, 향수 이름으로 검색할 수 있다. 방문자가 향수에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/014-intro-14",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1615,
+  "title": "나의 겨울 산행 도전 소개 페이지",
+  "desc": "겨울 산행 도전과 설경 산행을 소개하고, 산행 사진을 파일로 업로드할 수 있다. 방문자가 산행 기록에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/015-intro-15",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1616,
+  "title": "나의 다이어리 꾸미기 소개 페이지",
+  "desc": "다이어리 꾸미기와 스티커 컬렉션을 소개하고, 다이어리 사진을 파일로 업로드할 수 있다. 방문자가 꾸미기 아이디어에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/016-intro-16",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1617,
+  "title": "나의 와인 셀러 소개 페이지",
+  "desc": "모은 와인과 숙성 기록을 소개하고, 와인 이름으로 검색할 수 있다. 회원가입과 로그인으로 나만의 셀러 목록을 관리할 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/017-intro-17",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1618,
+  "title": "나의 드론 촬영 소개 페이지",
+  "desc": "드론으로 찍은 풍경 사진과 촬영 장소를 소개하고, 드론 사진을 파일로 업로드할 수 있다. 방문자가 사진에 댓글을 남길 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/018-intro-18",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1619,
+  "title": "나의 재즈 감상 소개 페이지",
+  "desc": "좋아하는 재즈 앨범과 명곡을 소개하고, 앨범 이름으로 검색할 수 있다. 방문자가 앨범에 좋아요를 누를 수 있다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/019-intro-19",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1620,
+  "title": "나의 취미 나눔 소개 플랫폼",
+  "desc": "여러 사람의 취미 기록을 한곳에 모으고, 취미 이름으로 기록을 검색할 수 있다. 관리자가 기록을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "나만의 소개 웹페이지",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/020-intro-20",
+  "resource": "entries",
+  "label": "항목",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1621,
+  "title": "나의 아침 러닝 기록 블로그",
+  "desc": "아침 러닝 코스와 기록을 블로그에 쓰고, 방문자가 글에 좋아요를 누를 수 있다. 코스 이름으로 글을 검색할 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/021-blog-01",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1622,
+  "title": "나의 꽃꽂이 취미 블로그",
+  "desc": "꽃꽂이 작품과 꽃 종류를 기록하고, 작품 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/022-blog-02",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1623,
+  "title": "나의 목공 DIY 블로그",
+  "desc": "직접 만든 목공 작품과 제작 과정을 기록하고, 회원가입과 로그인으로 나만의 목공 글을 관리할 수 있다. 작품 이름으로 글을 검색할 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/023-blog-03",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1624,
+  "title": "나의 낚시터 탐방 블로그",
+  "desc": "다녀온 낚시터와 조과를 기록하고, 낚시 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/024-blog-04",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1625,
+  "title": "나의 수제 맥주 도전 블로그",
+  "desc": "직접 만든 수제 맥주와 양조 과정을 기록하고, 맥주 이름으로 글을 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/025-blog-05",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1626,
+  "title": "나의 별자리 사진 블로그",
+  "desc": "밤하늘 별자리 사진과 관측 팁을 기록하고, 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/026-blog-06",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1627,
+  "title": "나의 도시락 만들기 블로그",
+  "desc": "매일 싸는 도시락과 레시피를 기록하고, 도시락 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/027-blog-07",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1628,
+  "title": "나의 펜팔 편지 쓰기 블로그",
+  "desc": "펜팔 편지 쓰기와 편지지 수집을 기록하고, 회원가입과 로그인으로 나만의 편지 글을 관리할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "likes"
+  ],
+  "folder": "day-2026-11-30/028-blog-08",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1629,
+  "title": "나의 캠핑 요리 기록 블로그",
+  "desc": "캠핑장에서 해먹은 요리를 기록하고, 요리 이름으로 글을 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/029-blog-09",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1630,
+  "title": "나의 사진 공모전 도전 블로그",
+  "desc": "사진 공모전 출품작과 결과를 기록하고, 출품 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/030-blog-10",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1631,
+  "title": "나의 발효 음식 도전 블로그",
+  "desc": "김치와 장류 발효 과정을 기록하고, 회원가입과 로그인으로 나만의 발효 글을 관리할 수 있다. 음식 이름으로 글을 검색할 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/031-blog-11",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1632,
+  "title": "나의 반려식물 키우기 블로그",
+  "desc": "키우는 반려식물과 물주기 기록을 기록하고, 식물 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/032-blog-12",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1633,
+  "title": "나의 독립 출판 도전 블로그",
+  "desc": "직접 만든 독립 출판물과 제작 과정을 기록하고, 출판물 이름으로 글을 검색할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/033-blog-13",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1634,
+  "title": "나의 새 관찰 기록 블로그",
+  "desc": "관찰한 새와 탐조 장소를 기록하고, 새 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/034-blog-14",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1635,
+  "title": "나의 복싱 입문 블로그",
+  "desc": "복싱 입문 과정과 훈련 일지를 기록하고, 훈련 기록을 추가·수정·삭제할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-30/035-blog-15",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1636,
+  "title": "나의 야시장 먹거리 블로그",
+  "desc": "야시장에서 맛본 음식과 가게를 기록하고, 음식 이름으로 글을 검색할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/036-blog-16",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1637,
+  "title": "나의 서핑 여행 기록 블로그",
+  "desc": "서핑하러 다닌 해변과 파도 기록을 기록하고, 회원가입과 로그인으로 나만의 여행 글을 관리할 수 있다. 해변 이름으로 글을 검색할 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/037-blog-17",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1638,
+  "title": "나의 빈티지 수집 블로그",
+  "desc": "모은 빈티지 물건과 수집 스토리를 기록하고, 물건 사진을 파일로 업로드할 수 있다. 방문자가 글에 좋아요를 누를 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/038-blog-18",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1639,
+  "title": "나의 홈카페 운영 블로그",
+  "desc": "집에서 운영하는 홈카페 메뉴와 분위기를 기록하고, 메뉴 사진을 파일로 업로드할 수 있다. 방문자가 글에 댓글을 남길 수 있다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/039-blog-19",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1640,
+  "title": "나의 동네 탐방 블로그 플랫폼",
+  "desc": "여러 사람의 동네 탐방 글을 한곳에 모으고, 동네 이름으로 글을 검색할 수 있다. 관리자가 글을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "간단한 블로그",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/040-blog-20",
+  "resource": "posts",
+  "label": "글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1641,
+  "title": "베이킹 포트폴리오",
+  "desc": "구운 빵과 케이크 작품을 사진과 함께 올리고, 빵 이름으로 작품을 검색할 수 있다. 방문자가 작품에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/041-portfolio-01",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1642,
+  "title": "드론 촬영 포트폴리오",
+  "desc": "드론으로 찍은 영상과 사진을 포트폴리오로 정리하고, 촬영 장소 이름으로 작품을 검색할 수 있다. 방문자가 작품에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/042-portfolio-02",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1643,
+  "title": "캘리그라피 포트폴리오",
+  "desc": "손글씨 캘리그라피 작품을 올리고, 작품 사진을 파일로 업로드할 수 있다. 방문자가 작품에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/043-portfolio-03",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1644,
+  "title": "목공 작품 포트폴리오",
+  "desc": "직접 만든 가구와 소품을 사진과 함께 올리고, 작품 이름으로 검색할 수 있다. 회원가입과 로그인으로 나만의 작품을 관리할 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/044-portfolio-04",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1645,
+  "title": "일러스트 포트폴리오",
+  "desc": "그린 일러스트와 캐릭터를 정리하고, 일러스트를 파일로 업로드할 수 있다. 방문자가 작품에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/045-portfolio-05",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1646,
+  "title": "패션 코디 포트폴리오",
+  "desc": "계절별 코디 사진과 스타일 팁을 올리고, 코디 사진을 파일로 업로드할 수 있다. 방문자가 코디에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/046-portfolio-06",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1647,
+  "title": "인테리어 포트폴리오",
+  "desc": "꾸민 방과 인테리어 전후 사진을 정리하고, 방 사진을 파일로 업로드할 수 있다. 방문자가 포트폴리오에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/047-portfolio-07",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1648,
+  "title": "웨딩 촬영 포트폴리오",
+  "desc": "웨딩 촬영 사진과 촬영 후기를 올리고, 촬영 장소 이름으로 검색할 수 있다. 방문자가 사진에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/048-portfolio-08",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1649,
+  "title": "제품 디자인 포트폴리오",
+  "desc": "디자인한 제품과 스케치를 정리하고, 제품 이름으로 작품을 검색할 수 있다. 회원가입과 로그인으로 나만의 작품을 관리할 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/049-portfolio-09",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1650,
+  "title": "광고 카피 포트폴리오",
+  "desc": "쓴 광고 문구와 캠페인 사례를 올리고, 캠페인 이름으로 검색할 수 있다. 방문자가 문구에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/050-portfolio-10",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1651,
+  "title": "게임 개발 포트폴리오",
+  "desc": "만든 미니 게임과 플레이 영상을 정리하고, 게임 이름으로 검색할 수 있다. 방문자가 게임에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/051-portfolio-11",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1652,
+  "title": "데이터 시각화 포트폴리오",
+  "desc": "만든 차트와 대시보드를 올리고, 주제 이름으로 작품을 검색할 수 있다. 방문자가 작품에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/052-portfolio-12",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1653,
+  "title": "사진작가 여행 포트폴리오",
+  "desc": "여행지에서 찍은 사진 작품을 정리하고, 여행지 이름으로 검색할 수 있다. 방문자가 사진에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/053-portfolio-13",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1654,
+  "title": "메이크업 포트폴리오",
+  "desc": "메이크업 룩과 사용 제품을 정리하고, 룩 사진을 파일로 업로드할 수 있다. 방문자가 룩에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/054-portfolio-14",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1655,
+  "title": "조경 디자인 포트폴리오",
+  "desc": "설계한 정원과 조경 사진을 올리고, 프로젝트 이름으로 검색할 수 있다. 회원가입과 로그인으로 나만의 프로젝트를 관리할 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/055-portfolio-15",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1656,
+  "title": "동영상 편집 포트폴리오",
+  "desc": "편집한 영상과 편집 포인트를 정리하고, 영상 제목으로 검색할 수 있다. 방문자가 영상에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/056-portfolio-16",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1657,
+  "title": "주얼리 디자인 포트폴리오",
+  "desc": "디자인한 주얼리와 제작 과정을 올리고, 주얼리 사진을 파일로 업로드할 수 있다. 방문자가 작품에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/057-portfolio-17",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1658,
+  "title": "건축 모형 포트폴리오",
+  "desc": "만든 건축 모형과 설계도를 정리하고, 모형 이름으로 검색할 수 있다. 방문자가 모형에 댓글을 남길 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/058-portfolio-18",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1659,
+  "title": "성우 연기 포트폴리오",
+  "desc": "녹음한 성우 연기와 캐릭터를 정리하고, 캐릭터 이름으로 검색할 수 있다. 방문자가 연기에 좋아요를 누를 수 있다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/059-portfolio-19",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1660,
+  "title": "크리에이터 포트폴리오 플랫폼",
+  "desc": "여러 크리에이터의 작품을 한곳에 모으고, 크리에이터 이름으로 작품을 검색할 수 있다. 관리자가 작품을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "포트폴리오 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/060-portfolio-20",
+  "resource": "projects",
+  "label": "프로젝트",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1661,
+  "title": "아침 오트밀 레시피 사이트",
+  "desc": "아침 오트밀 레시피를 공유하고, 재료로 레시피를 검색할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/061-recipes-01",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1662,
+  "title": "비건 디저트 레시피 사이트",
+  "desc": "비건 디저트 레시피를 공유하고, 디저트 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/062-recipes-02",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1663,
+  "title": "매운 요리 레시피 사이트",
+  "desc": "매운 요리 레시피와 매운맛 단계를 공유하고, 요리 이름으로 레시피를 검색할 수 있다. 회원가입과 로그인으로 나만의 레시피를 관리할 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/063-recipes-03",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1664,
+  "title": "밥솥 요리 레시피 사이트",
+  "desc": "밥솥으로 만드는 간편 요리 레시피를 공유하고, 요리 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/064-recipes-04",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1665,
+  "title": "그릭 샐러드 레시피 사이트",
+  "desc": "그릭 샐러드와 지중해식 드레싱 레시피를 공유하고, 재료로 레시피를 검색할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/065-recipes-05",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1666,
+  "title": "에어프라이어 치킨 레시피 사이트",
+  "desc": "에어프라이어로 만드는 치킨 레시피를 공유하고, 치킨 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/066-recipes-06",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1667,
+  "title": "도시락 반찬 레시피 사이트",
+  "desc": "도시락 반찬 레시피를 공유하고, 반찬 이름으로 레시피를 검색할 수 있다. 회원가입과 로그인으로 나만의 레시피를 관리할 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/067-recipes-07",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1668,
+  "title": "수프 레시피 사이트",
+  "desc": "따뜻한 수프와 스튜 레시피를 공유하고, 수프 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/068-recipes-08",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1669,
+  "title": "피자 레시피 사이트",
+  "desc": "집에서 만드는 피자 레시피와 토핑 조합을 공유하고, 토핑으로 레시피를 검색할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/069-recipes-09",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1670,
+  "title": "차와 음료 레시피 사이트",
+  "desc": "수제 차와 음료 레시피를 공유하고, 음료 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/070-recipes-10",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1671,
+  "title": "김밥 레시피 사이트",
+  "desc": "김밥 속 재료와 마는 법 레시피를 공유하고, 김밥 이름으로 레시피를 검색할 수 있다. 회원가입과 로그인으로 나만의 레시피를 관리할 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/071-recipes-11",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1672,
+  "title": "파스타 레시피 사이트",
+  "desc": "파스타 면 종류별 소스 레시피를 공유하고, 파스타 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/072-recipes-12",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1673,
+  "title": "저염식 레시피 사이트",
+  "desc": "저염식 건강 요리 레시피를 공유하고, 요리 이름으로 레시피를 검색할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/073-recipes-13",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1674,
+  "title": "간식 레시피 사이트",
+  "desc": "아이 간식과 간단 간식 레시피를 공유하고, 간식 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/074-recipes-14",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1675,
+  "title": "전통 떡 레시피 사이트",
+  "desc": "전통 떡과 한과 레시피를 공유하고, 떡 이름으로 레시피를 검색할 수 있다. 회원가입과 로그인으로 나만의 레시피를 관리할 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/075-recipes-15",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1676,
+  "title": "볶음밥 레시피 사이트",
+  "desc": "볶음밥 종류별 레시피를 공유하고, 재료로 레시피를 검색할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/076-recipes-16",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1677,
+  "title": "두부 스테이크 레시피 사이트",
+  "desc": "두부 스테이크와 두부 구이 레시피를 공유하고, 두부 요리 사진을 파일로 업로드할 수 있다. 방문자가 레시피에 좋아요를 누를 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/077-recipes-17",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1678,
+  "title": "고기 구이 레시피 사이트",
+  "desc": "고기 구이 부위별 레시피를 공유하고, 부위 이름으로 레시피를 검색할 수 있다. 방문자가 레시피에 댓글을 남길 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/078-recipes-18",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1679,
+  "title": "해산물 요리 레시피 사이트",
+  "desc": "해산물 요리 레시피를 공유하고, 해산물 이름으로 레시피를 검색할 수 있다. 회원가입과 로그인으로 나만의 레시피를 관리할 수 있다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/079-recipes-19",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1680,
+  "title": "레시피 공유 플랫폼",
+  "desc": "여러 사람의 레시피를 한곳에 모으고, 재료로 레시피를 검색할 수 있다. 관리자가 레시피를 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "레시피 공유 웹사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/080-recipes-20",
+  "resource": "recipes",
+  "label": "레시피",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1681,
+  "title": "홈트 스트레칭 기록 사이트",
+  "desc": "홈트 스트레칭 루틴과 기록을 공유하고, 스트레칭 이름으로 기록을 검색할 수 있다. 방문자가 루틴에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/081-fitness-01",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1682,
+  "title": "러닝 페이스 기록 사이트",
+  "desc": "러닝 페이스와 거리 기록을 공유하고, 코스 이름으로 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 러닝 기록을 관리할 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/082-fitness-02",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1683,
+  "title": "요가 자세 기록 사이트",
+  "desc": "요가 자세와 난이도를 기록하고, 자세 사진을 파일로 업로드할 수 있다. 방문자가 자세에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/083-fitness-03",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1684,
+  "title": "헬스장 운동 루틴 사이트",
+  "desc": "헬스장 부위별 운동 루틴을 공유하고, 운동 이름으로 루틴을 검색할 수 있다. 방문자가 루틴에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/084-fitness-04",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1685,
+  "title": "자전거 라이딩 기록 사이트",
+  "desc": "자전거 라이딩 코스와 속도를 기록하고, 코스 이름으로 기록을 검색할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/085-fitness-05",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1686,
+  "title": "등산 체력 기록 사이트",
+  "desc": "등산 체력 훈련과 산행 기록을 공유하고, 산 이름으로 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 산행 기록을 관리할 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/086-fitness-06",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1687,
+  "title": "복싱 훈련 기록 사이트",
+  "desc": "복싱 훈련 루틴과 기술을 기록하고, 훈련 사진을 파일로 업로드할 수 있다. 방문자가 훈련 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/087-fitness-07",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1688,
+  "title": "수영 영법 기록 사이트",
+  "desc": "수영 영법별 연습 기록을 공유하고, 영법 이름으로 기록을 검색할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/088-fitness-08",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1689,
+  "title": "체중 감량 기록 사이트",
+  "desc": "체중 감량 식단과 운동 기록을 공유하고, 날짜별 기록을 추가·수정·삭제할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "likes"
+  ],
+  "folder": "day-2026-11-30/089-fitness-09",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1690,
+  "title": "근력 운동 기록 사이트",
+  "desc": "근력 운동 중량과 세트 기록을 공유하고, 운동 이름으로 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 근력 기록을 관리할 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/090-fitness-10",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1691,
+  "title": "필라테스 기록 사이트",
+  "desc": "필라테스 동작과 기구별 루틴을 기록하고, 동작 사진을 파일로 업로드할 수 있다. 방문자가 루틴에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/091-fitness-11",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1692,
+  "title": "클라이밍 기록 사이트",
+  "desc": "클라이밍 루트와 난이도 기록을 공유하고, 암장 이름으로 기록을 검색할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/092-fitness-12",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1693,
+  "title": "태권도 수련 기록 사이트",
+  "desc": "태권도 품새와 수련 일지를 기록하고, 품새 이름으로 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 수련 기록을 관리할 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/093-fitness-13",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1694,
+  "title": "댄스 연습 기록 사이트",
+  "desc": "댄스 장르별 연습 영상과 루틴을 기록하고, 장르 이름으로 기록을 검색할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/094-fitness-14",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1695,
+  "title": "명상 호흡 기록 사이트",
+  "desc": "명상 호흡법과 마음챙김 기록을 공유하고, 호흡법 이름으로 기록을 검색할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/095-fitness-15",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1696,
+  "title": "크로스핏 와드 기록 사이트",
+  "desc": "크로스핏 와드와 기록 시간을 공유하고, 와드 이름으로 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 와드 기록을 관리할 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/096-fitness-16",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1697,
+  "title": "배드민턴 기록 사이트",
+  "desc": "배드민턴 경기와 연습 기록을 공유하고, 상대 이름으로 기록을 검색할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/097-fitness-17",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1698,
+  "title": "스쿼시 기록 사이트",
+  "desc": "스쿼시 경기와 랠리 기록을 공유하고, 경기 사진을 파일로 업로드할 수 있다. 방문자가 기록에 좋아요를 누를 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/098-fitness-18",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1699,
+  "title": "트레일 러닝 기록 사이트",
+  "desc": "트레일 러닝 코스와 고도 기록을 공유하고, 코스 이름으로 기록을 검색할 수 있다. 방문자가 기록에 댓글을 남길 수 있다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/099-fitness-19",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1700,
+  "title": "운동 기록 공유 플랫폼",
+  "desc": "여러 사람의 운동 기록을 한곳에 모으고, 운동 이름으로 기록을 검색할 수 있다. 관리자가 기록을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "헬스 및 운동 정보 제공 페이지",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/100-fitness-20",
+  "resource": "workouts",
+  "label": "운동 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1701,
+  "title": "섬 자전거 여행 일지 사이트",
+  "desc": "섬 자전거 여행 코스와 대여 정보를 공유하고, 섬 이름으로 일지를 검색할 수 있다. 방문자가 일지에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/101-travel-01",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1702,
+  "title": "산골 카페 여행 일지 사이트",
+  "desc": "산골 카페 여행과 카페 풍경을 공유하고, 카페 사진을 파일로 업로드할 수 있다. 방문자가 일지에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/102-travel-02",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1703,
+  "title": "야간 기차 여행 일지 사이트",
+  "desc": "야간 기차 여행과 차창 풍경을 공유하고, 노선 이름으로 일지를 검색할 수 있다. 회원가입과 로그인으로 나만의 여행 일지를 관리할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/103-travel-03",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1704,
+  "title": "온천 마을 산책 일지 사이트",
+  "desc": "온천 마을 산책 코스와 족욕탕 후기를 공유하고, 온천 사진을 파일로 업로드할 수 있다. 방문자가 일지에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/104-travel-04",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1705,
+  "title": "시장 골목 먹거리 여행 일지 사이트",
+  "desc": "여행지 시장 골목 먹거리와 노포를 공유하고, 시장 이름으로 일지를 검색할 수 있다. 방문자가 일지에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/105-travel-05",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1706,
+  "title": "미술관 여행 일지 사이트",
+  "desc": "여행지 미술관과 전시 후기를 공유하고, 미술관 사진을 파일로 업로드할 수 있다. 방문자가 일지에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/106-travel-06",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1707,
+  "title": "해변 캠핑 여행 일지 사이트",
+  "desc": "해변 캠핑장과 캠핑 후기를 공유하고, 캠핑장 이름으로 일지를 검색할 수 있다. 회원가입과 로그인으로 나만의 일지를 관리할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/107-travel-07",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1708,
+  "title": "단풍 여행 일지 사이트",
+  "desc": "단풍 명소와 단풍 시기를 공유하고, 단풍 사진을 파일로 업로드할 수 있다. 방문자가 일지에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/108-travel-08",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1709,
+  "title": "벚꽃 여행 일지 사이트",
+  "desc": "벚꽃 명소와 개화 시기를 공유하고, 벚꽃 사진을 파일로 업로드할 수 있다. 방문자가 일지에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/109-travel-09",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1710,
+  "title": "성지순례 여행 일지 사이트",
+  "desc": "성지순례 코스와 순례 후기를 공유하고, 코스 이름으로 일지를 검색할 수 있다. 회원가입과 로그인으로 나만의 일지를 관리할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/110-travel-10",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1711,
+  "title": "섬 드라이브 여행 일지 사이트",
+  "desc": "섬 드라이브 코스와 전망대를 공유하고, 전망대 사진을 파일로 업로드할 수 있다. 방문자가 일지에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/111-travel-11",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1712,
+  "title": "겨울 설경 여행 일지 사이트",
+  "desc": "겨울 설경 명소와 눈 여행 후기를 공유하고, 설경 사진을 파일로 업로드할 수 있다. 방문자가 일지에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/112-travel-12",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1713,
+  "title": "기차역 여행 일지 사이트",
+  "desc": "간이 기차역 여행과 역 주변 풍경을 공유하고, 역 이름으로 일지를 검색할 수 있다. 회원가입과 로그인으로 나만의 일지를 관리할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/113-travel-13",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1714,
+  "title": "농촌 체험 여행 일지 사이트",
+  "desc": "농촌 체험 프로그램과 수확 체험을 공유하고, 체험 사진을 파일로 업로드할 수 있다. 방문자가 일지에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/114-travel-14",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1715,
+  "title": "도시 야경 여행 일지 사이트",
+  "desc": "도시 야경 명소와 촬영 팁을 공유하고, 야경 사진을 파일로 업로드할 수 있다. 방문자가 일지에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/115-travel-15",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1716,
+  "title": "해돋이 여행 일지 사이트",
+  "desc": "해돋이 명소와 일출 시간 정보를 공유하고, 해돋이 사진을 파일로 업로드할 수 있다. 방문자가 일지에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/116-travel-16",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1717,
+  "title": "계곡 물놀이 여행 일지 사이트",
+  "desc": "계곡 물놀이 장소와 물놀이 후기를 공유하고, 계곡 이름으로 일지를 검색할 수 있다. 회원가입과 로그인으로 나만의 일지를 관리할 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/117-travel-17",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1718,
+  "title": "문화재 탐방 여행 일지 사이트",
+  "desc": "문화재 탐방과 역사 이야기를 공유하고, 문화재 사진을 파일로 업로드할 수 있다. 방문자가 일지에 댓글을 남길 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/118-travel-18",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1719,
+  "title": "별보기 여행 일지 사이트",
+  "desc": "별보기 명소와 은하수 사진을 공유하고, 명소 사진을 파일로 업로드할 수 있다. 방문자가 일지에 좋아요를 누를 수 있다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/119-travel-19",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1720,
+  "title": "여행 일지 공유 플랫폼",
+  "desc": "여러 사람의 여행 일지를 한곳에 모으고, 여행지 이름으로 일지를 검색할 수 있다. 관리자가 일지를 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "여행 일지 공유 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/120-travel-20",
+  "resource": "trips",
+  "label": "여행 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1721,
+  "title": "아침 플레이리스트 공유 사이트",
+  "desc": "아침에 듣기 좋은 플레이리스트를 공유하고, 플레이리스트 이름으로 검색할 수 있다. 방문자가 플레이리스트에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/121-music-01",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1722,
+  "title": "집중 음악 추천 사이트",
+  "desc": "집중할 때 듣는 음악을 추천하고, 곡 이름으로 음악을 검색할 수 있다. 회원가입과 로그인으로 나만의 추천 목록을 관리할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/122-music-02",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1723,
+  "title": "재즈 앨범 감상 사이트",
+  "desc": "재즈 앨범 감상평을 공유하고, 앨범 사진을 파일로 업로드할 수 있다. 방문자가 감상평에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/123-music-03",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1724,
+  "title": "클래식 입문 추천 사이트",
+  "desc": "클래식 입문 곡을 추천하고, 작곡가 이름으로 곡을 검색할 수 있다. 방문자가 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/124-music-04",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1725,
+  "title": "인디 밴드 소개 사이트",
+  "desc": "인디 밴드와 공연 정보를 소개하고, 밴드 이름으로 검색할 수 있다. 방문자가 밴드에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/125-music-05",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1726,
+  "title": "영화 OST 추천 사이트",
+  "desc": "영화 OST 명곡을 추천하고, 영화 제목으로 곡을 검색할 수 있다. 회원가입과 로그인으로 나만의 OST 목록을 관리할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/126-music-06",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1727,
+  "title": "운동 플레이리스트 사이트",
+  "desc": "운동할 때 듣는 신나는 플레이리스트를 공유하고, 플레이리스트 사진을 파일로 업로드할 수 있다. 방문자가 플레이리스트에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/127-music-07",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1728,
+  "title": "힙합 앨범 리뷰 사이트",
+  "desc": "힙합 앨범 리뷰를 공유하고, 앨범 이름으로 리뷰를 검색할 수 있다. 방문자가 리뷰에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/128-music-08",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1729,
+  "title": "트로트 명곡 추천 사이트",
+  "desc": "트로트 명곡과 가수 정보를 추천하고, 가수 이름으로 곡을 검색할 수 있다. 방문자가 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/129-music-09",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1730,
+  "title": "드라이브 음악 추천 사이트",
+  "desc": "드라이브할 때 듣는 음악을 추천하고, 곡 이름으로 음악을 검색할 수 있다. 회원가입과 로그인으로 나만의 드라이브 목록을 관리할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/130-music-10",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1731,
+  "title": "카페 배경음악 추천 사이트",
+  "desc": "카페에서 흘러나오는 배경음악을 추천하고, 카페 이름으로 음악을 검색할 수 있다. 방문자가 음악에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/131-music-11",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1732,
+  "title": "수면 유도 음악 사이트",
+  "desc": "잠들 때 듣는 잔잔한 음악을 공유하고, 곡 이름으로 음악을 검색할 수 있다. 방문자가 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/132-music-12",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1733,
+  "title": "K-POP 커버곡 공유 사이트",
+  "desc": "K-POP 커버곡과 안무 영상을 공유하고, 커버 사진을 파일로 업로드할 수 있다. 방문자가 커버곡에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/133-music-13",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1734,
+  "title": "록 페스티벌 후기 사이트",
+  "desc": "록 페스티벌 후기와 라인업을 공유하고, 페스티벌 이름으로 후기를 검색할 수 있다. 방문자가 후기에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/134-music-14",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1735,
+  "title": "어쿠스틱 연주 공유 사이트",
+  "desc": "어쿠스틱 기타 연주를 공유하고, 곡 이름으로 연주를 검색할 수 있다. 회원가입과 로그인으로 나만의 연주 목록을 관리할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/135-music-15",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1736,
+  "title": "전자 음악 추천 사이트",
+  "desc": "전자 음악과 DJ 믹스를 추천하고, DJ 이름으로 음악을 검색할 수 있다. 방문자가 음악에 댓글을 남길 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/136-music-16",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1737,
+  "title": "뮤지컬 넘버 추천 사이트",
+  "desc": "뮤지컬 명곡 넘버를 추천하고, 뮤지컬 이름으로 곡을 검색할 수 있다. 방문자가 곡에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/137-music-17",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1738,
+  "title": "재즈 공연 후기 사이트",
+  "desc": "재즈 공연 후기와 연주자 정보를 공유하고, 공연장 사진을 파일로 업로드할 수 있다. 방문자가 후기에 좋아요를 누를 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/138-music-18",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1739,
+  "title": "악기 연습곡 추천 사이트",
+  "desc": "악기 연습곡과 난이도를 추천하고, 악기 이름으로 곡을 검색할 수 있다. 회원가입과 로그인으로 나만의 연습곡 목록을 관리할 수 있다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/139-music-19",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1740,
+  "title": "음악 추천 공유 플랫폼",
+  "desc": "여러 사람의 음악 추천을 한곳에 모으고, 곡 이름으로 추천을 검색할 수 있다. 관리자가 추천을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "음악 추천 및 공유 플랫폼",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/140-music-20",
+  "resource": "tracks",
+  "label": "곡",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1741,
+  "title": "베이킹 초보 포럼",
+  "desc": "베이킹 초보의 질문과 답변을 나누고, 질문 제목으로 게시글을 검색할 수 있다. 방문자가 게시글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/141-forum-01",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1742,
+  "title": "자전거 정비 포럼",
+  "desc": "자전거 정비 질문과 노하우를 나누고, 부품 이름으로 게시글을 검색할 수 있다. 회원가입과 로그인으로 나만의 질문을 관리할 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/142-forum-02",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1743,
+  "title": "반려식물 포럼",
+  "desc": "반려식물 키우기 질문과 답변을 나누고, 식물 사진을 파일로 업로드할 수 있다. 방문자가 게시글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/143-forum-03",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1744,
+  "title": "홈카페 포럼",
+  "desc": "홈카페 메뉴와 기기 질문을 나누고, 메뉴 이름으로 게시글을 검색할 수 있다. 방문자가 게시글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/144-forum-04",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1745,
+  "title": "드론 입문 포럼",
+  "desc": "드론 입문 질문과 비행 팁을 나누고, 드론 모델 이름으로 게시글을 검색할 수 있다. 회원가입과 로그인으로 나만의 질문을 관리할 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/145-forum-05",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1746,
+  "title": "천체 관측 포럼",
+  "desc": "천체 관측 질문과 관측 팁을 나누고, 천체 사진을 파일로 업로드할 수 있다. 방문자가 게시글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/146-forum-06",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1747,
+  "title": "손글씨 포럼",
+  "desc": "손글씨와 필기구 질문을 나누고, 손글씨 사진을 파일로 업로드할 수 있다. 방문자가 게시글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/147-forum-07",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1748,
+  "title": "낚시 채비 포럼",
+  "desc": "낚시 채비와 포인트 질문을 나누고, 낚시터 이름으로 게시글을 검색할 수 있다. 회원가입과 로그인으로 나만의 질문을 관리할 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/148-forum-08",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1749,
+  "title": "캠핑 요리 장비 포럼",
+  "desc": "캠핑 요리 장비 추천과 사용 후기를 나누고, 장비 이름으로 게시글을 검색할 수 있다. 방문자가 게시글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/149-forum-09",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1750,
+  "title": "보드게임 룰 포럼",
+  "desc": "보드게임 룰 질문과 공략을 나누고, 게임 이름으로 게시글을 검색할 수 있다. 방문자가 게시글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/150-forum-10",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1751,
+  "title": "목공 공방 포럼",
+  "desc": "목공 공방 질문과 작품 후기를 나누고, 작품 사진을 파일로 업로드할 수 있다. 방문자가 게시글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/151-forum-11",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1752,
+  "title": "마라톤 훈련 포럼",
+  "desc": "마라톤 훈련 질문과 대회 정보를 나누고, 대회 이름으로 게시글을 검색할 수 있다. 회원가입과 로그인으로 나만의 질문을 관리할 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/152-forum-12",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1753,
+  "title": "영화 감상 포럼",
+  "desc": "영화 감상평과 해석을 나누고, 영화 제목으로 게시글을 검색할 수 있다. 방문자가 게시글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/153-forum-13",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1754,
+  "title": "향수 취향 포럼",
+  "desc": "향수 취향과 추천 질문을 나누고, 향수 이름으로 게시글을 검색할 수 있다. 방문자가 게시글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/154-forum-14",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1755,
+  "title": "등산 코스 포럼",
+  "desc": "등산 코스 질문과 산행 후기를 나누고, 산 사진을 파일로 업로드할 수 있다. 방문자가 게시글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/155-forum-15",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1756,
+  "title": "도자기 공방 포럼",
+  "desc": "도자기 공방 질문과 빚기 팁을 나누고, 도자기 사진을 파일로 업로드할 수 있다. 회원가입과 로그인으로 나만의 질문을 관리할 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/156-forum-16",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1757,
+  "title": "기타 연주 포럼",
+  "desc": "기타 연주 질문과 코드 팁을 나누고, 곡 이름으로 게시글을 검색할 수 있다. 방문자가 게시글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/157-forum-17",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1758,
+  "title": "사진 공모전 포럼",
+  "desc": "사진 공모전 정보와 출품 후기를 나누고, 공모전 이름으로 게시글을 검색할 수 있다. 방문자가 게시글에 좋아요를 누를 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/158-forum-18",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1759,
+  "title": "독서 모임 포럼",
+  "desc": "독서 모임 질문과 책 추천을 나누고, 책 제목으로 게시글을 검색할 수 있다. 방문자가 게시글에 댓글을 남길 수 있다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/159-forum-19",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1760,
+  "title": "취미 포럼 플랫폼",
+  "desc": "여러 취미의 질문과 답변을 한곳에 모으고, 취미 이름으로 게시글을 검색할 수 있다. 관리자가 게시글을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "온라인 포럼 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/160-forum-20",
+  "resource": "threads",
+  "label": "게시글",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1761,
+  "title": "수제 잼 온라인 상점",
+  "desc": "수제 잼과 과일청을 판매하고, 잼 이름으로 상품을 검색할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/161-shop-01",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1762,
+  "title": "반려견 덴탈 간식 상점",
+  "desc": "반려견 덴탈 간식과 치아 건강 간식을 판매하고, 간식 사진을 파일로 업로드할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/162-shop-02",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1763,
+  "title": "캔들 온라인 상점",
+  "desc": "수제 캔들과 향초를 판매하고, 향 이름으로 상품을 검색할 수 있다. 회원가입과 로그인으로 나만의 주문을 관리할 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/163-shop-03",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1764,
+  "title": "도자기 소품 상점",
+  "desc": "수제 도자기 소품을 판매하고, 도자기 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/164-shop-04",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1765,
+  "title": "수제 입욕제 상점",
+  "desc": "수제 입욕제와 배쓰밤을 판매하고, 입욕제 이름으로 상품을 검색할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/165-shop-05",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1766,
+  "title": "빈티지 데님 상점",
+  "desc": "빈티지 데님과 청바지를 판매하고, 데님 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/166-shop-06",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1767,
+  "title": "식물 화분 상점",
+  "desc": "반려식물과 화분을 판매하고, 식물 이름으로 상품을 검색할 수 있다. 회원가입과 로그인으로 나만의 주문을 관리할 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/167-shop-07",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1768,
+  "title": "수제 가방 상점",
+  "desc": "수제 가방과 파우치를 판매하고, 가방 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/168-shop-08",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1769,
+  "title": "커피 드립백 상점",
+  "desc": "커피 드립백과 콜드브루를 판매하고, 드립백 이름으로 상품을 검색할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/169-shop-09",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1770,
+  "title": "수제 쿠키 상점",
+  "desc": "수제 쿠키와 베이킹 키트를 판매하고, 쿠키 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/170-shop-10",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1771,
+  "title": "인형 옷 상점",
+  "desc": "인형 옷과 소품을 판매하고, 옷 이름으로 상품을 검색할 수 있다. 회원가입과 로그인으로 나만의 주문을 관리할 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/171-shop-11",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1772,
+  "title": "꽃다발 배송 상점",
+  "desc": "꽃다발과 꽃바구니를 판매하고, 꽃다발 사진을 파일로 업로드할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/172-shop-12",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1773,
+  "title": "전통차 다과 상점",
+  "desc": "전통차와 다과 세트를 판매하고, 다과 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/173-shop-13",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1774,
+  "title": "아로마 캔들 상점",
+  "desc": "아로마 캔들과 왁스 타블렛을 판매하고, 캔들 사진을 파일로 업로드할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/174-shop-14",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1775,
+  "title": "수제 롤케이크 상점",
+  "desc": "수제 롤케이크와 미니 케이크를 판매하고, 롤케이크 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/175-shop-15",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1776,
+  "title": "캠핑 랜턴 소품 상점",
+  "desc": "캠핑 랜턴과 감성 조명 소품을 판매하고, 랜턴 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/176-shop-16",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1777,
+  "title": "수제 액자 상점",
+  "desc": "수제 액자와 포스터를 판매하고, 액자 이름으로 상품을 검색할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/177-shop-17",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1778,
+  "title": "반려묘 용품 상점",
+  "desc": "반려묘 용품과 캣타워를 판매하고, 용품 사진을 파일로 업로드할 수 있다. 방문자가 상품에 좋아요를 누를 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/178-shop-18",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1779,
+  "title": "수제 한과 선물세트 상점",
+  "desc": "수제 한과 선물세트와 전통 과자를 판매하고, 한과 사진을 파일로 업로드할 수 있다. 방문자가 상품에 댓글을 남길 수 있다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/179-shop-19",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1780,
+  "title": "핸드메이드 상점 플랫폼",
+  "desc": "여러 핸드메이드 상품을 한곳에 모으고, 상품 이름으로 상품을 검색할 수 있다. 관리자가 상품을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "온라인 상점",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/180-shop-20",
+  "resource": "products",
+  "label": "상품",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1781,
+  "title": "아침 출근 날씨 사이트",
+  "desc": "아침 출근길 날씨와 옷차림 정보를 제공하고, 지역 이름으로 날씨 기록을 검색할 수 있다. 방문자가 날씨 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/181-weather-01",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1782,
+  "title": "등산 날씨 사이트",
+  "desc": "산별 날씨와 등산 적정 정보를 제공하고, 산 사진을 파일로 업로드할 수 있다. 방문자가 날씨 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/182-weather-02",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1783,
+  "title": "바다 낚시 날씨 사이트",
+  "desc": "바다 낚시 날씨와 파도 정보를 제공하고, 낚시터 이름으로 날씨 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 낚시 날씨 기록을 관리할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/183-weather-03",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1784,
+  "title": "캠핑장 우천 날씨 사이트",
+  "desc": "캠핑장 우천 시 날씨와 대피 정보를 제공하고, 캠핑장 사진을 파일로 업로드할 수 있다. 방문자가 날씨 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/184-weather-04",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1785,
+  "title": "자전거 라이딩 날씨 사이트",
+  "desc": "라이딩 코스별 날씨와 바람 정보를 제공하고, 코스 이름으로 날씨 기록을 검색할 수 있다. 방문자가 날씨 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/185-weather-05",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1786,
+  "title": "스키장 날씨 사이트",
+  "desc": "스키장별 날씨와 설질 정보를 제공하고, 스키장 사진을 파일로 업로드할 수 있다. 방문자가 날씨 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/186-weather-06",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1787,
+  "title": "해수욕장 날씨 사이트",
+  "desc": "해수욕장별 날씨와 수온 정보를 제공하고, 해수욕장 이름으로 날씨 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 해수욕 날씨 기록을 관리할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "입문",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/187-weather-07",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1788,
+  "title": "농사 날씨 사이트",
+  "desc": "농촌 지역 날씨와 농사 적정 정보를 제공하고, 지역 사진을 파일로 업로드할 수 있다. 방문자가 날씨 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/188-weather-08",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1789,
+  "title": "골프장 날씨 사이트",
+  "desc": "골프장별 날씨와 라운딩 적정 정보를 제공하고, 골프장 이름으로 날씨 기록을 검색할 수 있다. 방문자가 날씨 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "search"
+  ],
+  "folder": "day-2026-11-30/189-weather-09",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1790,
+  "title": "별보기 날씨 사이트",
+  "desc": "별보기 명소별 날씨와 구름 정보를 제공하고, 명소 이름으로 날씨 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 별보기 날씨 기록을 관리할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/190-weather-10",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1791,
+  "title": "마라톤 대회 날씨 사이트",
+  "desc": "마라톤 대회별 날씨와 기온 정보를 제공하고, 대회 이름으로 날씨 기록을 검색할 수 있다. 방문자가 날씨 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/191-weather-11",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1792,
+  "title": "페스티벌 날씨 사이트",
+  "desc": "야외 페스티벌별 날씨와 우천 정보를 제공하고, 페스티벌 사진을 파일로 업로드할 수 있다. 방문자가 날씨 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/192-weather-12",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1793,
+  "title": "섬 여행 날씨 사이트",
+  "desc": "섬별 날씨와 배편 운항 정보를 제공하고, 섬 이름으로 날씨 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 섬 날씨 기록을 관리할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/193-weather-13",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1794,
+  "title": "벚꽃 개화 날씨 사이트",
+  "desc": "벚꽃 명소별 날씨와 개화 정보를 제공하고, 벚꽃 사진을 파일로 업로드할 수 있다. 방문자가 날씨 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "기본",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/194-weather-14",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1795,
+  "title": "겨울 낚시 날씨 사이트",
+  "desc": "겨울 낚시터별 날씨와 결빙 정보를 제공하고, 낚시터 이름으로 날씨 기록을 검색할 수 있다. 방문자가 날씨 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/195-weather-15",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1796,
+  "title": "드론 비행 날씨 사이트",
+  "desc": "드론 비행 적정 날씨와 바람 정보를 제공하고, 비행 장소 이름으로 날씨 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 비행 날씨 기록을 관리할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/196-weather-16",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1797,
+  "title": "야외 결혼식 날씨 사이트",
+  "desc": "야외 결혼식장별 날씨와 우천 대비 정보를 제공하고, 결혼식장 사진을 파일로 업로드할 수 있다. 방문자가 날씨 기록에 좋아요를 누를 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "likes",
+   "upload"
+  ],
+  "folder": "day-2026-11-30/197-weather-17",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1798,
+  "title": "서핑 날씨 사이트",
+  "desc": "서핑 해변별 날씨와 파도 정보를 제공하고, 해변 이름으로 날씨 기록을 검색할 수 있다. 방문자가 날씨 기록에 댓글을 남길 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "comments",
+   "search"
+  ],
+  "folder": "day-2026-11-30/198-weather-18",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1799,
+  "title": "전통시장 날씨 사이트",
+  "desc": "전통시장별 날씨와 장날 정보를 제공하고, 시장 이름으로 날씨 기록을 검색할 수 있다. 회원가입과 로그인으로 나만의 시장 날씨 기록을 관리할 수 있다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search"
+  ],
+  "folder": "day-2026-11-30/199-weather-19",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
+ },
+ {
+  "num": 1800,
+  "title": "날씨 정보 공유 플랫폼",
+  "desc": "여러 지역의 날씨 기록을 한곳에 모으고, 지역 이름으로 날씨 기록을 검색할 수 있다. 관리자가 날씨 기록을 검수하고 회원을 관리할 수 있다. 회원가입과 로그인으로 회원을 구분한다.",
+  "category": "날씨 정보 제공 사이트",
+  "difficulty": "심화",
+  "features": [
+   "auth",
+   "search",
+   "admin"
+  ],
+  "folder": "day-2026-11-30/200-weather-20",
+  "resource": "reports",
+  "label": "날씨 기록",
+  "day": 9,
+  "date": "2026-11-30"
  }
 ]
