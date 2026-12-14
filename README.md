@@ -300,8 +300,10 @@ No model changes are required (the schema avoids provider-specific enums).
 | Check | Command | Result |
 | --- | --- | --- |
 | TypeScript | `npm run typecheck` | 0 errors |
-| Production build | `npm run build` | 22 routes, ~103 kB shared JS |
-| E2E (Playwright, Chromium) | `python3 e2e/verify.py --base http://localhost:3000` | 24 screenshots, **0 console errors** |
+| Production build | `npm run build` | 28 routes, ~103 kB shared JS |
+| E2E flow (Playwright) | `python3 e2e/verify.py --base http://localhost:3100` | log-in → 11 screens → booking → payment → lookup/cancel → tenant switch → mobile: 24 screenshots, **0 console errors** |
+| Server actions | `python3 e2e/actions.py --base http://localhost:3100` | settings save, reminder job, CRM note, ⌘K search, booking status — pass, 0 errors |
+| Store CRUD | `python3 e2e/crud.py --base http://localhost:3100` | manual booking, reschedule, service & FAQ create/delete — pass, 0 errors |
 
 The E2E script (`e2e/verify.py`) logs in, walks every console screen, opens the public portal, talks to the AI
 widget, completes a real booking with the payment simulator, finds it in `/book/lookup`, cancels it, switches

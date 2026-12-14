@@ -127,7 +127,9 @@ export async function createBooking(input: CreateBookingInput): Promise<CreateBo
     },
   });
 
-  const depositAmount = service.depositRequired && tenant.depositEnabled ? tenant.depositAmount : 0;
+  // Store-side registrations (phone / walk-in / admin) never ask for a deposit.
+  const staffChannel = ["ADMIN", "PHONE", "WALK_IN"].includes(input.channel ?? "");
+  const depositAmount = !staffChannel && service.depositRequired && tenant.depositEnabled ? tenant.depositAmount : 0;
   let paymentInfo: { receipt: string; last4: string } | null = null;
 
   if (depositAmount > 0) {
