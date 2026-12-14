@@ -1,0 +1,22 @@
+services:
+  reserveflow:
+    build: .
+    container_name: reserveflow-ai
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: "file:/app/data/reserveflow.db"
+      AUTH_SECRET: "change-this-in-production-openssl-rand-hex-32"
+      NEXT_PUBLIC_APP_URL: "http://localhost:3000"
+      CRON_SECRET: "dev-cron-secret"
+      SEED_DEMO: "true"
+      # Optional — enables LLM answers grounded on the store knowledge base.
+      # OPENAI_API_KEY: ""
+      # OPENAI_BASE_URL: "https://api.openai.com/v1"
+      # OPENAI_MODEL: "gpt-4o-mini"
+    volumes:
+      - reserveflow-data:/app/data
+
+volumes:
+  reserveflow-data:

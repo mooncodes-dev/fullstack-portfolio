@@ -1,0 +1,436 @@
+// ReserveFlow AI — Prisma schema
+// SQLite by default (zero-config local + demo). For PostgreSQL, change the
+// provider to "postgresql" and set DATABASE_URL; no model changes are needed.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+/// Platform account. One account can belong to several stores (tenants).
+model User {
+  id           String       @id @default(cuid())
+  email        String       @unique
+  name         String
+  passwordHash String
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+  memberships  Membership[]
+  staff        Staff[]
+}
+
+model Tenant {
+  id            String  @id @default(cuid())
+  slug          String  @unique
+  name          String
+  businessType  String  @default("BEAUTY") // BEAUTY | CLINIC | ACADEMY | FITNESS | STUDIO
+  tagline       String?
+  description   String?
+  phone         String
+  address       String
+  addressDetail String?
+  mapUrl        String?
+
+  /// Booking policy
+  slotIntervalMin       Int     @default(15)
+  leadTimeHours         Int     @default(2)
+  bookingWindowDays     Int     @default(30)
+  depositEnabled        Boolean @default(true)
+  depositAmount         Int     @default(10000)
+  cancellationPolicy    String?
+  latePolicy            String?
+  parkingInfo           String?
+  directions            String?
+  prepNotice            String?
+  aftercareNotice       String?
+
+  /// Assistant behaviour
+  assistantName         String  @default("리저브")
+  assistantTone         String  @default("FRIENDLY") // FRIENDLY | PROFESSIONAL | CONCISE
+  afterHoursMessage     String?
+  handoffPhone          String?
+
+  /// White-label accent for the public portal
+  brandColor            String  @default("#4F46E5")
+  timezone              String  @default("Asia/Seoul")
+  currency              String  @default("KRW")
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+
+  memberships       Membership[]
+  staff             Staff[]
+  serviceCategories ServiceCategory[]
+  services          Service[]
+  businessHours     BusinessHour[]
+  holidays          Holiday[]
+  customers         Customer[]
+  bookings          Booking[]
+  leads             Lead[]
+  conversations     Conversation[]
+  tickets           SupportTicket[]
+  faqs              Faq[]
+  notificationRules NotificationRule[]
+  notificationLogs  NotificationLog[]
+  payments          Payment[]
+  bookingQuestions  BookingQuestion[]
+}
+
+model Membership {
+  id       String @id @default(cuid())
+  userId   String
+  tenantId String
+  role     String @default("STAFF") // OWNER | MANAGER | STAFF
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tenant   Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, tenantId])
+  @@index([tenantId])
+}
+
+model Staff {
+  id        String  @id @default(cuid())
+  tenantId  String
+  userId    String?
+  name      String
+  title     String?
+  phone     String?
+  email     String?
+  color     String  @default("#4F46E5")
+  bio       String?
+  isActive  Boolean @default(true)
+  sortOrder Int     @default(0)
+  createdAt DateTime @default(now())
+
+  tenant     Tenant         @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user       User?          @relation(fields: [userId], references: [id])
+  services   StaffService[]
+  bookings   Booking[]
+  staffHours StaffHour[]
+  leads      Lead[]
+
+  @@index([tenantId])
+}
+
+model StaffService {
+  staffId   String
+  serviceId String
+  staff     Staff   @relation(fields: [staffId], references: [id], onDelete: Cascade)
+  service   Service @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+
+  @@id([staffId, serviceId])
+}
+
+/// Weekly shift for a staff member. Times are local "HH:mm".
+model StaffHour {
+  id        String  @id @default(cuid())
+  staffId   String
+  weekday   Int // 0 = Sunday ... 6 = Saturday
+  startTime String  @default("10:00")
+  endTime   String  @default("19:00")
+  isOff     Boolean @default(false)
+  staff     Staff   @relation(fields: [staffId], references: [id], onDelete: Cascade)
+
+  @@unique([staffId, weekday])
+}
+
+model BusinessHour {
+  id         String  @id @default(cuid())
+  tenantId   String
+  weekday    Int // 0 = Sunday ... 6 = Saturday
+  openTime   String  @default("10:00")
+  closeTime  String  @default("19:00")
+  breakStart String?
+  breakEnd   String?
+  isClosed   Boolean @default(false)
+  tenant     Tenant  @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@unique([tenantId, weekday])
+}
+
+model Holiday {
+  id       String @id @default(cuid())
+  tenantId String
+  date     String // YYYY-MM-DD (store local date)
+  reason   String
+  tenant   Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@unique([tenantId, date])
+  @@index([tenantId, date])
+}
+
+model ServiceCategory {
+  id        String    @id @default(cuid())
+  tenantId  String
+  name      String
+  sortOrder Int       @default(0)
+  tenant    Tenant    @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  services  Service[]
+
+  @@index([tenantId])
+}
+
+model Service {
+  id              String  @id @default(cuid())
+  tenantId        String
+  categoryId      String?
+  name            String
+  description     String?
+  durationMin     Int     @default(60)
+  bufferMin       Int     @default(10)
+  price           Int     @default(0)
+  depositRequired Boolean @default(false)
+  isActive        Boolean @default(true)
+  sortOrder       Int     @default(0)
+  preparation     String?
+  aftercare       String?
+  createdAt       DateTime @default(now())
+
+  tenant    Tenant         @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  category  ServiceCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  staff     StaffService[]
+  bookings  Booking[]
+  leads     Lead[]
+
+  @@index([tenantId, isActive])
+}
+
+model Customer {
+  id          String    @id @default(cuid())
+  tenantId    String
+  name        String
+  phone       String
+  email       String?
+  birthday    String? // MM-DD
+  memo        String?
+  tags        String    @default("") // comma separated: VIP,단골,민감피부
+  source      String    @default("PORTAL") // PORTAL | WIDGET | PHONE | WALK_IN | REFERRAL
+  visitCount  Int       @default(0)
+  totalSpent  Int       @default(0)
+  noShowCount Int       @default(0)
+  lastVisitAt DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  tenant     Tenant       @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  bookings   Booking[]
+  leads      Lead[]
+  logs       NotificationLog[]
+  payments   Payment[]
+
+  @@unique([tenantId, phone])
+  @@index([tenantId, lastVisitAt])
+}
+
+model Booking {
+  id            String    @id @default(cuid())
+  tenantId      String
+  code          String    @unique // e.g. RF-8KQ2M
+  customerId    String
+  serviceId     String
+  staffId       String
+  startAt       DateTime
+  endAt         DateTime
+  status        String    @default("CONFIRMED") // PENDING | CONFIRMED | COMPLETED | CANCELLED | NO_SHOW
+  channel       String    @default("PORTAL") // PORTAL | WIDGET | PHONE | WALK_IN | ADMIN
+  price         Int
+  depositAmount Int       @default(0)
+  paymentStatus String    @default("NONE") // NONE | PENDING | PAID | REFUNDED
+  requestNote   String?
+  answers       String? // JSON array of {question, answer}
+  internalMemo  String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  cancelledAt   DateTime?
+  cancelReason  String?
+  reminderSent  Boolean   @default(false)
+  d1Sent        Boolean   @default(false)
+
+  tenant   Tenant        @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  customer Customer      @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  service  Service       @relation(fields: [serviceId], references: [id])
+  staff    Staff         @relation(fields: [staffId], references: [id])
+  payment  Payment?
+  logs     NotificationLog[]
+
+  @@index([tenantId, startAt])
+  @@index([tenantId, staffId, startAt])
+  @@index([tenantId, status])
+  @@index([customerId])
+}
+
+model Payment {
+  id         String    @id @default(cuid())
+  tenantId   String
+  bookingId  String    @unique
+  customerId String
+  amount     Int
+  method     String    @default("CARD") // CARD | KAKAO_PAY | NAVER_PAY | TRANSFER
+  status     String    @default("PAID") // PENDING | PAID | REFUNDED | FAILED
+  provider   String    @default("MOCK")
+  receiptNo  String    @unique
+  cardLast4  String?
+  paidAt     DateTime  @default(now())
+  refundedAt DateTime?
+
+  tenant   Tenant   @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  booking  Booking  @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  customer Customer @relation(fields: [customerId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId, paidAt])
+}
+
+model Lead {
+  id            String    @id @default(cuid())
+  tenantId      String
+  customerId    String?
+  name          String
+  phone         String
+  stage         String    @default("NEW") // NEW | CONFIRMED | VISITED | CHURNED | CARE
+  source        String    @default("PORTAL")
+  interestId    String?
+  ownerId       String?
+  value         Int       @default(0)
+  note          String?
+  nextActionAt  DateTime?
+  lastContactAt DateTime?
+  sortOrder     Int       @default(0)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  tenant    Tenant        @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  customer  Customer?     @relation(fields: [customerId], references: [id], onDelete: SetNull)
+  interest  Service?      @relation(fields: [interestId], references: [id], onDelete: SetNull)
+  owner     Staff?        @relation(fields: [ownerId], references: [id], onDelete: SetNull)
+  activities LeadActivity[]
+
+  @@index([tenantId, stage])
+}
+
+model LeadActivity {
+  id        String   @id @default(cuid())
+  leadId    String
+  type      String   @default("NOTE") // NOTE | STAGE | CALL | SMS | BOOKING | PAYMENT
+  body      String
+  actor     String   @default("시스템")
+  createdAt DateTime @default(now())
+  lead      Lead     @relation(fields: [leadId], references: [id], onDelete: Cascade)
+
+  @@index([leadId, createdAt])
+}
+
+model Conversation {
+  id            String    @id @default(cuid())
+  tenantId      String
+  sessionId     String    @unique
+  channel       String    @default("WEB")
+  visitorName   String?
+  phone         String?
+  status        String    @default("BOT") // BOT | HANDOFF | CLOSED
+  afterHours    Boolean   @default(false)
+  resolved      Boolean   @default(false)
+  startedAt     DateTime  @default(now())
+  lastMessageAt DateTime  @default(now())
+
+  tenant    Tenant        @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  messages  Message[]
+  tickets   SupportTicket[]
+
+  @@index([tenantId, lastMessageAt])
+}
+
+model Message {
+  id             String   @id @default(cuid())
+  conversationId String
+  role           String // USER | ASSISTANT | SYSTEM
+  content        String
+  intent         String?
+  createdAt      DateTime @default(now())
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+}
+
+model SupportTicket {
+  id             String    @id @default(cuid())
+  tenantId       String
+  conversationId String?
+  name           String?
+  phone          String?
+  topic          String
+  message        String
+  status         String    @default("OPEN") // OPEN | ANSWERED | CLOSED
+  priority       String    @default("NORMAL")
+  createdAt      DateTime  @default(now())
+  answeredAt     DateTime?
+
+  tenant       Tenant        @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  conversation Conversation? @relation(fields: [conversationId], references: [id], onDelete: SetNull)
+
+  @@index([tenantId, status])
+}
+
+model Faq {
+  id        String  @id @default(cuid())
+  tenantId  String
+  question  String
+  answer    String
+  category  String  @default("GENERAL") // GENERAL | PRICE | LOCATION | POLICY | PREP | AFTERCARE
+  keywords  String  @default("")
+  sortOrder Int     @default(0)
+  isActive  Boolean @default(true)
+  tenant    Tenant  @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId, isActive])
+}
+
+model BookingQuestion {
+  id        String  @id @default(cuid())
+  tenantId  String
+  label     String
+  type      String  @default("TEXT") // TEXT | SELECT | CHECKBOX
+  options   String? // JSON array for SELECT
+  required  Boolean @default(false)
+  sortOrder Int     @default(0)
+  tenant    Tenant  @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId])
+}
+
+model NotificationRule {
+  id            String  @id @default(cuid())
+  tenantId      String
+  kind          String  @default("REMINDER") // D1 | REMINDER | CONFIRM | CARE
+  channel       String  @default("ALIMTALK") // ALIMTALK | SMS
+  offsetMinutes Int     @default(120)
+  template      String
+  enabled       Boolean @default(true)
+  tenant        Tenant  @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId, enabled])
+}
+
+model NotificationLog {
+  id         String   @id @default(cuid())
+  tenantId   String
+  bookingId  String?
+  customerId String?
+  channel    String   @default("ALIMTALK")
+  kind       String   @default("REMINDER")
+  recipient  String
+  template   String
+  body       String
+  status     String   @default("SENT") // QUEUED | SENT | FAILED
+  error      String?
+  sentAt     DateTime @default(now())
+
+  tenant   Tenant    @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  booking  Booking?  @relation(fields: [bookingId], references: [id], onDelete: SetNull)
+  customer Customer? @relation(fields: [customerId], references: [id], onDelete: SetNull)
+
+  @@index([tenantId, sentAt])
+  @@index([bookingId, kind])
+}

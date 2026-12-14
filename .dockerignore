@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+data
+prisma/data
+downloads
+*.log
+.env
+.env.local
+Dockerfile
+docker-compose.yml
