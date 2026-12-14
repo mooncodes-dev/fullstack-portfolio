@@ -33,6 +33,9 @@ export default async function MessagesPage() {
     }),
   ]);
 
+  const kindOrder: Record<string, number> = { CONFIRM: 0, D1: 1, REMINDER: 2, CARE: 3, CUSTOM: 4 };
+  rules.sort((a, b) => (kindOrder[a.kind] ?? 9) - (kindOrder[b.kind] ?? 9));
+
   const sentToday = counts.find((row) => row.status === "SENT")?._count._all ?? 0;
   const failedToday = counts.find((row) => row.status === "FAILED")?._count._all ?? 0;
   const activeRules = rules.filter((rule) => rule.enabled).length;
