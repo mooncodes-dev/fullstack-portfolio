@@ -311,6 +311,15 @@ tenants and repeats the portal + dashboard on a 390×844 mobile viewport. Captur
 `downloads/reserveflow_shots/` (outside the repo) and the product shots used above are in
 `public/screenshots/`.
 
+## Security notes
+
+- Passwords hashed with scrypt (`scrypt$salt$hash`), sessions are signed HttpOnly/SameSite=Lax cookies (14 days).
+- Every server action and API route re-resolves the session and the membership for the active tenant before reading or writing.
+- Public endpoints only expose what a customer could see: `lookup` requires phone + store, `manage` requires the booking code and matching phone, and changes are blocked inside the 24-hour policy window.
+- Deposit payments are a **simulated gateway** — no PAN is stored (only the last 4 digits and a receipt number) and no external charge happens.
+- The embeddable portal is allowed via `Content-Security-Policy: frame-ancestors *` for `/book/*` only.
+- Secrets live in env vars (`AUTH_SECRET`, `CRON_SECRET`, optional `OPENAI_API_KEY`); nothing sensitive is sent to the client bundle.
+
 ## Roadmap
 
 - Real payment gateway (Toss Payments / Stripe) behind the existing `Payment` abstraction
