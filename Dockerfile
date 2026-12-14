@@ -4,8 +4,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends openssl ca-cert
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 
-# Install dependencies (cached layer)
+# Install dependencies (cached layer) — the Prisma schema is needed for the
+# postinstall `prisma generate` step.
 COPY package.json package-lock.json ./
+COPY prisma ./prisma
 RUN npm ci
 
 # Build
