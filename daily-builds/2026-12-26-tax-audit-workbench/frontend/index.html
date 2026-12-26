@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LedgerGuard — 세무·회계 기장 보조 및 증빙 이상거래 탐지 워크벤치</title>
+  <meta name="description" content="법인카드·통장·증빙 3자 대조, 계정과목 자동 분류, 이상거래 탐지, 부가세·원천세 마감 체크리스트를 하나의 로컬 워크벤치에서.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 이동</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="wordmark">LEDGERGUARD</span>
+      <span class="ver">v1.0</span>
+    </div>
+    <div class="topbar-controls">
+      <select id="workspace-select" class="select ws-select" aria-label="워크스페이스 선택"></select>
+      <button id="btn-upload-open" class="btn" type="button">데이터 업로드</button>
+      <button id="btn-load-demo" class="btn btn-primary" type="button">샘플 불러오기</button>
+      <a id="link-report" class="btn" href="#" target="_blank" rel="noopener">인쇄 리포트</a>
+      <a id="link-xlsx" class="btn" href="#">XLSX</a>
+      <button id="theme-toggle" class="btn btn-theme" type="button" aria-label="라이트/다크 테마 전환">LIGHT</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="주요 화면">
+    <button class="tab active" type="button" data-tab="overview" id="nav-overview">개요</button>
+    <button class="tab" type="button" data-tab="ledger" id="nav-ledger">분개장</button>
+    <button class="tab" type="button" data-tab="findings" id="nav-findings">이상거래 <span class="tab-count" id="count-findings"></span></button>
+    <button class="tab" type="button" data-tab="recon" id="nav-recon">3자 대조 <span class="tab-count" id="count-recon"></span></button>
+    <button class="tab" type="button" data-tab="compliance" id="nav-compliance">세무 마감</button>
+    <button class="tab" type="button" data-tab="rules" id="nav-rules">규칙</button>
+    <button class="tab" type="button" data-tab="log" id="nav-log">감사 로그</button>
+  </nav>
+
+  <main id="main">
+    <section id="empty-state" class="empty hidden">
+      <p class="eyebrow">WORKSPACE</p>
+      <h1>분석할 데이터가 없습니다</h1>
+      <p class="empty-desc">가상 샘플 데이터로 바로 체험하거나, 법인카드 명세 · 통장 입출금 · 매입 증빙(CSV/XLSX)을 업로드해 워크스페이스를 만드세요.</p>
+      <div class="empty-actions">
+        <button id="btn-empty-demo" class="btn btn-primary" type="button">샘플(가상) 데이터 불러오기</button>
+        <button id="btn-empty-new" class="btn" type="button">새 워크스페이스 만들기</button>
+      </div>
+      <p class="fineprint">샘플 데이터는 전부 가상이며 실제 사업자·개인정보가 포함되지 않습니다. 모든 처리는 로컬에서 이루어집니다.</p>
+    </section>
+
+    <!-- 개요 -->
+    <section id="view-overview" class="view hidden" aria-labelledby="ov-title">
+      <div class="view-head">
+        <div>
+          <p class="eyebrow">OVERVIEW</p>
+          <h1 id="ov-title">감사 검토 개요</h1>
+          <p class="view-sub" id="ov-sub"></p>
+        </div>
+        <div class="view-actions">
+          <button id="btn-overview-upload" class="btn" type="button">파일 업로드</button>
+          <button id="btn-reclassify" class="btn" type="button">재분류 실행</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="kpi-grid">
+        <div class="kpi"><div class="kpi-l">분석 기간</div><div class="kpi-v kpi-v-sm" id="kpi-period">—</div><div class="kpi-s" id="kpi-period-sub">—</div></div>
+        <div class="kpi"><div class="kpi-l">총 지출 (카드+통장)</div><div class="kpi-v" id="kpi-expense">—</div><div class="kpi-s" id="kpi-expense-sub">—</div></div>
+        <div class="kpi"><div class="kpi-l">거래 건수</div><div class="kpi-v" id="kpi-txns">—</div><div class="kpi-s" id="kpi-txns-sub">—</div></div>
+        <div class="kpi"><div class="kpi-l">HIGH 이슈</div><div class="kpi-v kpi-high" id="kpi-high">—</div><div class="kpi-s" id="kpi-high-sub">—</div></div>
+        <div class="kpi"><div class="kpi-l">대조 불일치</div><div class="kpi-v" id="kpi-recon">—</div><div class="kpi-s" id="kpi-recon-sub">—</div></div>
+        <div class="kpi"><div class="kpi-l">위험지수 (0–100)</div><div class="kpi-v" id="kpi-risk">—</div><div class="kpi-s" id="kpi-risk-sub">—</div></div>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <div class="panel-head"><h2>계정과목별 지출</h2><span class="panel-meta">카드·통장 지출 기준</span></div>
+          <div class="table-wrap"><table class="data-table" id="account-table">
+            <thead><tr><th>계정</th><th class="num">건수</th><th class="num">금액</th><th class="bar-col">비중</th></tr></thead>
+            <tbody></tbody>
+          </table></div>
+        </div>
+        <div class="panel-stack">
+          <div class="panel">
+            <div class="panel-head"><h2>위험 등급 분포</h2><span class="panel-meta">탐지 이슈 기준</span></div>
+            <div class="sev-list" id="sev-list"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h2>상위 거래처</h2><span class="panel-meta">금액 상위 8</span></div>
+            <div class="table-wrap"><table class="data-table" id="vendor-table">
+              <thead><tr><th>거래처</th><th class="num">건수</th><th class="num">금액</th></tr></thead>
+              <tbody></tbody>
+            </table></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h2>우선 검토 대상 — HIGH</h2><button class="link-btn" type="button" id="btn-goto-findings">이상거래 전체 보기</button></div>
+        <div class="table-wrap"><table class="data-table" id="high-table">
+          <thead><tr><th>등급</th><th>코드</th><th>항목</th><th>근거 사유</th><th>대상</th><th>상태</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+
+      <p class="disclaimer" id="ov-disclaimer"></p>
+    </section>
+
+    <!-- 분개장 -->
+    <section id="view-ledger" class="view hidden" aria-labelledby="lg-title">
+      <div class="view-head">
+        <div>
+          <p class="eyebrow">LEDGER</p>
+          <h1 id="lg-title">거래·분개장</h1>
+          <p class="view-sub">행을 선택하면 분개 제안과 계정과목 오버라이드·검토 상태를 저장할 수 있습니다.</p>
+        </div>
+      </div>
+      <div class="toolbar">
+        <select id="flt-source" class="select" aria-label="출처 필터">
+          <option value="">출처: 전체</option>
+          <option value="card">법인카드</option>
+          <option value="bank">통장</option>
+          <option value="invoice">증빙</option>
+        </select>
+        <select id="flt-account" class="select" aria-label="계정과목 필터"><option value="">계정과목: 전체</option></select>
+        <select id="flt-status" class="select" aria-label="검토 상태 필터"><option value="">상태: 전체</option></select>
+        <input id="flt-q" class="input" type="search" placeholder="거래처·적요·승인번호 검색" aria-label="검색">
+        <span class="toolbar-meta" id="ledger-count"></span>
+      </div>
+      <div class="panel no-pad">
+        <div class="table-wrap"><table class="data-table" id="ledger-table">
+          <thead><tr>
+            <th>일자</th><th>시간</th><th>출처</th><th>거래처 / 적요</th>
+            <th class="num">금액</th><th>계정과목</th><th>분개 제안</th><th>부가세</th><th class="num">신뢰도</th><th>상태</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <!-- 이상거래 -->
+    <section id="view-findings" class="view hidden" aria-labelledby="fd-title">
+      <div class="view-head">
+        <div>
+          <p class="eyebrow">FINDINGS</p>
+          <h1 id="fd-title">이상거래 탐지 결과</h1>
+          <p class="view-sub">규칙 기반 후보 목록입니다. 각 항목의 검토 상태와 메모를 저장하면 위험지수에 반영됩니다.</p>
+        </div>
+      </div>
+      <div class="toolbar">
+        <div class="seg" id="sev-filter" role="group" aria-label="등급 필터">
+          <button class="seg-btn active" type="button" data-sev="">전체</button>
+          <button class="seg-btn" type="button" data-sev="HIGH">HIGH</button>
+          <button class="seg-btn" type="button" data-sev="MEDIUM">MEDIUM</button>
+          <button class="seg-btn" type="button" data-sev="LOW">LOW</button>
+        </div>
+        <select id="flt-finding-status" class="select" aria-label="이슈 상태 필터"><option value="">상태: 전체</option></select>
+        <span class="toolbar-meta" id="findings-count"></span>
+      </div>
+      <div class="panel no-pad">
+        <div class="table-wrap"><table class="data-table findings-table" id="findings-table">
+          <thead><tr>
+            <th>등급</th><th>코드</th><th>항목</th><th>근거 사유</th><th>권고 조치</th><th>상태</th><th>메모</th><th></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <!-- 3자 대조 -->
+    <section id="view-recon" class="view hidden" aria-labelledby="rc-title">
+      <div class="view-head">
+        <div>
+          <p class="eyebrow">RECONCILIATION</p>
+          <h1 id="rc-title">카드 ↔ 통장 ↔ 증빙 3자 대조</h1>
+          <p class="view-sub">승인번호·사업자번호·금액·일자·상호 유사도를 점수화해 최적 매칭을 배정합니다.</p>
+        </div>
+      </div>
+      <div class="chip-row" id="recon-chips"></div>
+      <div class="panel no-pad">
+        <div class="table-wrap"><table class="data-table" id="recon-table">
+          <thead><tr>
+            <th>대조 유형</th><th>상태</th><th>상세</th><th class="num">금액차</th><th class="num">일자차</th><th class="num">점수</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <!-- 세무 마감 -->
+    <section id="view-compliance" class="view hidden" aria-labelledby="cp-title">
+      <div class="view-head">
+        <div>
+          <p class="eyebrow">VAT · WITHHOLDING</p>
+          <h1 id="cp-title">부가세·원천세 마감 검토</h1>
+          <p class="view-sub">공제/불공제 후보, 원천세 대상 후보, 마감 체크리스트를 데이터에서 자동 생성합니다.</p>
+        </div>
+      </div>
+      <div class="kpi-grid kpi-grid-4" id="cp-kpis"></div>
+
+      <div class="panel">
+        <div class="panel-head"><h2>마감 체크리스트</h2><span class="panel-meta">상태·메모 영속 저장</span></div>
+        <div id="checklist-list" class="checklist"></div>
+      </div>
+
+      <div class="panel no-pad">
+        <div class="panel-head pad"><h2>부가세 공제·불공제 후보</h2><span class="panel-meta" id="vat-count"></span></div>
+        <div class="table-wrap tall"><table class="data-table" id="vat-table">
+          <thead><tr><th>일자</th><th>거래처</th><th>계정</th><th class="num">금액</th><th class="num">세액</th><th>처리</th><th>비고</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+
+      <div class="panel no-pad">
+        <div class="panel-head pad"><h2>원천세 대상 후보</h2><span class="panel-meta" id="wht-count"></span></div>
+        <div class="table-wrap"><table class="data-table" id="wht-table">
+          <thead><tr><th>일자</th><th>거래처</th><th>소득유형</th><th>세율</th><th class="num">지급액</th><th class="num">예상 세액</th><th>비고</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+      <p class="disclaimer" id="cp-disclaimer"></p>
+    </section>
+
+    <!-- 규칙 -->
+    <section id="view-rules" class="view hidden" aria-labelledby="rl-title">
+      <div class="view-head">
+        <div>
+          <p class="eyebrow">RULES</p>
+          <h1 id="rl-title">분류 규칙</h1>
+          <p class="view-sub">키워드·계정과목·우선순위를 편집하면 전체 워크스페이스가 즉시 재분류됩니다.</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h2>새 규칙 추가</h2><span class="panel-meta">쉼표로 키워드 구분</span></div>
+        <form id="rule-form" class="rule-form">
+          <label class="field"><span>계정과목</span><select id="rule-account" class="select" required></select></label>
+          <label class="field field-wide"><span>키워드</span><input id="rule-keywords" class="input" type="text" placeholder="예: 택배, 퀵서비스, 용달" required></label>
+          <label class="field"><span>제외 키워드</span><input id="rule-excludes" class="input" type="text" placeholder="선택"></label>
+          <label class="field field-sm"><span>우선순위</span><input id="rule-priority" class="input" type="number" value="60" min="0" max="200"></label>
+          <button class="btn btn-primary" type="submit">규칙 추가</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h2>담당자 지정(오버라이드)</h2><span class="panel-meta">현재 워크스페이스</span></div>
+        <div class="table-wrap"><table class="data-table" id="overrides-table">
+          <thead><tr><th>거래처 키</th><th>계정과목</th><th>지정 시각</th><th></th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+
+      <div class="panel no-pad">
+        <div class="panel-head pad"><h2>전체 규칙</h2><span class="panel-meta" id="rules-count"></span></div>
+        <div class="table-wrap tall"><table class="data-table" id="rules-table">
+          <thead><tr><th>ID</th><th>계정과목</th><th>키워드</th><th>제외</th><th class="num">우선순위</th><th>출처</th><th>활성</th><th></th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <!-- 감사 로그 -->
+    <section id="view-log" class="view hidden" aria-labelledby="log-title">
+      <div class="view-head">
+        <div>
+          <p class="eyebrow">AUDIT LOG</p>
+          <h1 id="log-title">감사 로그</h1>
+          <p class="view-sub">업로드·검토·규칙 변경 등 모든 조작 이력을 최신순으로 기록합니다.</p>
+        </div>
+      </div>
+      <div class="panel no-pad">
+        <div class="table-wrap tall"><table class="data-table" id="log-table">
+          <thead><tr><th>시각</th><th>주체</th><th>작업</th><th>상세</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+    </section>
+  </main>
+
+  <aside id="drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow" id="drawer-code">TRANSACTION</p>
+        <h2 id="drawer-title">거래 상세</h2>
+      </div>
+      <button class="btn btn-theme" type="button" id="drawer-close" aria-label="닫기">닫기</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="modal-title">데이터 업로드</h2>
+        <button class="btn btn-theme" type="button" id="modal-close" aria-label="닫기">닫기</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

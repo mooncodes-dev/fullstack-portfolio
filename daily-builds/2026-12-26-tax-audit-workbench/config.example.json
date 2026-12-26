@@ -1,0 +1,10 @@
+{
+  "host": "127.0.0.1",
+  "port": 8765,
+  "db_path": "data/ledgerguard.db",
+  "llm": {
+    "base_url": "",
+    "model": "",
+    "api_key_env": "LG_LLM_API_KEY"
+  }
+}

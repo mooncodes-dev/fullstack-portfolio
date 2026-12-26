@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "LedgerGuard: 서버 실행",
+      "type": "shell",
+      "command": "python3 backend/server.py --port 8765",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "LedgerGuard: 단위 테스트",
+      "type": "shell",
+      "command": "python3 tests/test_unit.py",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "LedgerGuard: API 테스트",
+      "type": "shell",
+      "command": "python3 tests/test_api.py",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "LedgerGuard: E2E 테스트 (Playwright)",
+      "type": "shell",
+      "command": "python3 tests/e2e_playwright.py",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "LedgerGuard: 샘플 CSV 재생성",
+      "type": "shell",
+      "command": "python3 -m backend.sample_data samples",
+      "problemMatcher": []
+    },
+    {
+      "label": "LedgerGuard: 전체 테스트",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "LedgerGuard: 단위 테스트",
+        "LedgerGuard: API 테스트",
+        "LedgerGuard: E2E 테스트 (Playwright)"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

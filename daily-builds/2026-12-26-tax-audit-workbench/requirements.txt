@@ -1,0 +1,9 @@
+# LedgerGuard v1.0.0
+# 핵심 서버/엔진/내보내기는 Python 3.10+ 표준 라이브러리만으로 동작합니다.
+# 아래 패키지는 선택 사항입니다.
+
+# XLSX 읽기/쓰기 (미설치 시 XLSX 내보내기는 내장 stdlib writer로 폴백)
+openpyxl>=3.1
+
+# E2E 브라우저 테스트 전용 (런타임에는 불필요)
+# playwright>=1.40

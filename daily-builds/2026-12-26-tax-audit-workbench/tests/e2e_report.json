@@ -1,0 +1,338 @@
+{
+  "total": 53,
+  "passed": 53,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "empty state visible before data load",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme defaults to dark",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "KPI 총 지출 37,404,700",
+      "pass": true,
+      "detail": "37,404,700"
+    },
+    {
+      "name": "KPI 거래 건수 79",
+      "pass": true,
+      "detail": "79"
+    },
+    {
+      "name": "KPI HIGH 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "name": "KPI 대조 불일치 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "name": "KPI 기간",
+      "pass": true,
+      "detail": "2026-11-01 ~ 2026-11-30"
+    },
+    {
+      "name": "account breakdown rendered",
+      "pass": true,
+      "detail": "14"
+    },
+    {
+      "name": "top vendors rendered (8)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "HIGH issues table rendered (8)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "overview disclaimer visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "workspace select has demo option",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot desktop-dark-1440.png saved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow at 1440 (overview)",
+      "pass": true,
+      "detail": "{'vw': 1440, 'scrollWidth': 1440, 'bodyScrollWidth': 1440, 'maxRight': 1440, 'worst': 'HEADER.topbar'}"
+    },
+    {
+      "name": "theme toggles to light",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "light theme background is white",
+      "pass": true,
+      "detail": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "screenshot desktop-light-1440.png saved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme back to dark",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ledger lists 79 rows",
+      "pass": true,
+      "detail": "79"
+    },
+    {
+      "name": "ledger source filter bank -> 15 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ledger search '스타벅스' -> 1 row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "drawer opens with journal table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "drawer shows classification reason",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "소명 초안 template generated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "override persisted on ledger row (830 소모품비)",
+      "pass": true,
+      "detail": "2026-11-02\t09:15\t법인카드\t스타벅스 역삼점\n팀 커피\t12,300\t830 소모품비\t차) 830 소모품비 11,182 + 135 부가세대급금 1,118 / 대) 253 미지급금 12,300\t공제 후보\t0.9"
+    },
+    {
+      "name": "review status persisted on ledger row",
+      "pass": true,
+      "detail": "2026-11-02\t09:15\t법인카드\t스타벅스 역삼점\n팀 커피\t12,300\t830 소모품비\t차) 830 소모품비 11,182 + 135 부가세대급금 1,118 / 대) 253 미지급금 12,300\t공제 후보\t0.9"
+    },
+    {
+      "name": "override listed in rules tab",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "learned user rule listed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "findings lists 30 rows",
+      "pass": true,
+      "detail": "30"
+    },
+    {
+      "name": "severity filter MEDIUM -> 15 rows",
+      "pass": true,
+      "detail": "15"
+    },
+    {
+      "name": "severity filter HIGH -> 8 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "finding status saved via UI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "finding draft modal opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "finding status persisted after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "recon chips include AMT_DIFF/UNPAID/NO_PROOF",
+      "pass": true,
+      "detail": "MATCHED11\nAMT_DIFF1\nDATE_DIFF1\nUNPAID3\nNO_PROOF3\nCARD_ONLY21"
+    },
+    {
+      "name": "recon table has >= 40 rows",
+      "pass": true,
+      "detail": "40"
+    },
+    {
+      "name": "checklist has 10 items",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "VAT candidates table 60 rows",
+      "pass": true,
+      "detail": "60"
+    },
+    {
+      "name": "withholding candidates 2 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compliance disclaimer visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "checklist saved",
+      "pass": true,
+      "detail": "부가세 공제 후보\n50\n세액 1,467,564원\n부가세 불공제 후보\n8\n세액 221,089원\n원천세 대상 후보\n2\n예상 세액 106,700원\n체크리스트 완료\n1 / 10\n상태·메모 저장됨"
+    },
+    {
+      "name": "checklist persisted after tab switch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "user rule added via UI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "user rule deleted via UI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "audit log records review actions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "HTML report export 200 with print CSS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "XLSX export returns zip workbook",
+      "pass": true,
+      "detail": "26249"
+    },
+    {
+      "name": "mobile loads workspace overview",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow at 375 across all tabs",
+      "pass": true,
+      "detail": "('overview', {'vw': 375, 'scrollWidth': 375, 'bodyScrollWidth': 375, 'maxRight': 375, 'worst': 'HEADER.topbar'})"
+    },
+    {
+      "name": "screenshot mobile-dark-375.png saved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile drawer fits viewport width",
+      "pass": true,
+      "detail": "{'x': 0, 'y': 0, 'width': 375, 'height': 812}"
+    },
+    {
+      "name": "CSV upload inserts 1 row",
+      "pass": true,
+      "detail": "e2e_upload_card.csv 처리 완료 — 인식 1건 · 신규 1건 · 중복 건너뜀 0건 · 오류 건너뜀 0건\n인코딩 utf-8 · 구분자 , · 인식 열: amount, approval_no, date, memo, merchant"
+    },
+    {
+      "name": "zero console errors during E2E",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "metrics": {
+    "overflow_1440_overview": {
+      "vw": 1440,
+      "scrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "maxRight": 1440,
+      "worst": "HEADER.topbar"
+    },
+    "overflow_375": {
+      "overview": {
+        "vw": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "maxRight": 375,
+        "worst": "HEADER.topbar"
+      },
+      "ledger": {
+        "vw": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "maxRight": 375,
+        "worst": "HEADER.topbar"
+      },
+      "findings": {
+        "vw": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "maxRight": 375,
+        "worst": "HEADER.topbar"
+      },
+      "recon": {
+        "vw": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "maxRight": 375,
+        "worst": "HEADER.topbar"
+      },
+      "compliance": {
+        "vw": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "maxRight": 375,
+        "worst": "HEADER.topbar"
+      },
+      "rules": {
+        "vw": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "maxRight": 375,
+        "worst": "HEADER.topbar"
+      },
+      "log": {
+        "vw": 375,
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "maxRight": 375,
+        "worst": "HEADER.topbar"
+      }
+    },
+    "console_errors": 0,
+    "shot_paths": [
+      "shots/desktop-dark-1440.png",
+      "shots/desktop-light-1440.png",
+      "shots/mobile-dark-375.png"
+    ]
+  }
+}
