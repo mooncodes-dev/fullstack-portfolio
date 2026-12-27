@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.db-wal
+*.db-shm
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+siteledger-backup-*.json

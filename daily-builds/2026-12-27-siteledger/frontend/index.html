@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SiteLedger — 건설·인테리어 견적·공정 워크벤치</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="app-header">
+  <div class="brand"><strong>SiteLedger</strong><span class="version">v1.0.0</span></div>
+  <label class="visually-hidden" for="project-select">프로젝트 선택</label>
+  <select id="project-select" aria-label="프로젝트 선택"></select>
+  <span id="header-status" role="status"></span>
+  <button id="theme-toggle" class="btn" type="button" aria-label="테마 전환">라이트</button>
+</header>
+
+<nav id="nav-tabs" aria-label="주요 탭">
+  <button type="button" data-tab="overview" aria-current="page">개요</button>
+  <button type="button" data-tab="bom">물량 산출</button>
+  <button type="button" data-tab="unitprice">일위대가</button>
+  <button type="button" data-tab="schedule">공정표</button>
+  <button type="button" data-tab="vo">변경계약·리스크</button>
+  <button type="button" data-tab="exports">발주서·내역서</button>
+  <button type="button" data-tab="data">데이터</button>
+</nav>
+
+<main id="view">
+  <!-- 개요 -->
+  <section id="tab-overview" class="tab-panel" aria-label="개요">
+    <div class="kpi-grid">
+      <article class="kpi card" id="kpi-contract"><span class="kpi-label">기준 계약</span><span class="kpi-value num">-</span><span class="kpi-sub muted">최초 계약금액</span></article>
+      <article class="kpi card" id="kpi-revised"><span class="kpi-label">변경 후 계약</span><span class="kpi-value num">-</span><span class="kpi-sub muted">승인 VO 반영</span></article>
+      <article class="kpi card" id="kpi-bom-total"><span class="kpi-label">BOM 합계</span><span class="kpi-value num">-</span><span class="kpi-sub muted">물량 산출 총액</span></article>
+      <article class="kpi card" id="kpi-schedule"><span class="kpi-label">공정 기간</span><span class="kpi-value num">-</span><span class="kpi-sub muted">완료 예정일</span></article>
+      <article class="kpi card" id="kpi-critical"><span class="kpi-label">크리티컬 작업</span><span class="kpi-value num">-</span><span class="kpi-sub muted">여유 0일 작업 수</span></article>
+      <article class="kpi card" id="kpi-vo-pending"><span class="kpi-label">승인 대기 VO</span><span class="kpi-value num">-</span><span class="kpi-sub muted">결정 필요 건수</span></article>
+      <article class="kpi card" id="kpi-risk-exposure"><span class="kpi-label">리스크 노출액</span><span class="kpi-value num">-</span><span class="kpi-sub muted">확률 가중 기대값</span></article>
+    </div>
+    <div class="grid-2">
+      <section class="panel card" aria-labelledby="overview-trade-title">
+        <h2 id="overview-trade-title">공종별 금액</h2>
+        <div id="overview-trade-bars"><p class="muted">없음</p></div>
+      </section>
+      <section class="panel card" aria-labelledby="overview-meta-title">
+        <h2 id="overview-meta-title">프로젝트 정보</h2>
+        <div id="overview-meta"><p class="muted">없음</p></div>
+      </section>
+    </div>
+    <div class="grid-2">
+      <section class="panel card" aria-labelledby="overview-vo-title">
+        <h2 id="overview-vo-title">승인 대기 변경계약</h2>
+        <div id="overview-vo-list"><p class="muted">없음</p></div>
+      </section>
+      <section class="panel card" aria-labelledby="overview-risk-title">
+        <h2 id="overview-risk-title">상위 리스크</h2>
+        <div id="overview-risk-list"><p class="muted">없음</p></div>
+      </section>
+    </div>
+  </section>
+
+  <!-- 물량 산출 -->
+  <section id="tab-bom" class="tab-panel" aria-label="물량 산출" hidden>
+    <div class="toolbar">
+      <div class="field"><label for="bom-search">검색</label><input id="bom-search" type="search" placeholder="품명·코드·규격"></div>
+      <div class="field"><label for="bom-filter-trade">공종</label><select id="bom-filter-trade"><option value="">전체 공종</option></select></div>
+      <div class="field"><label for="bom-filter-zone">구역</label><select id="bom-filter-zone"><option value="">전체 구역</option></select></div>
+      <button id="btn-bom-add" class="btn btn-primary" type="button">항목 추가</button>
+      <button id="btn-bom-recalc" class="btn" type="button">재계산</button>
+      <button id="btn-bom-export-csv" class="btn" type="button">CSV 내보내기</button>
+    </div>
+    <div class="table-scroll">
+      <table id="bom-table">
+        <thead><tr><th>코드</th><th>구역</th><th>공종</th><th>품명</th><th>규격</th><th>단위</th><th>산출식</th><th class="num">수량</th><th class="num">할증</th><th class="num">단가</th><th class="num">금액</th><th>비고</th></tr></thead>
+        <tbody id="bom-tbody"></tbody>
+      </table>
+    </div>
+    <div class="grid-2">
+      <section class="panel card" aria-labelledby="bom-summary-title"><h2 id="bom-summary-title">합계</h2><div id="bom-summary"></div></section>
+      <section class="panel card" aria-labelledby="bom-trade-summary-title"><h2 id="bom-trade-summary-title">공종별 소계</h2><div id="bom-trade-summary"></div></section>
+    </div>
+    <section class="panel card" id="bom-sim-panel" aria-labelledby="bom-sim-title">
+      <h2 id="bom-sim-title">할증 시뮬레이션</h2>
+      <div class="toolbar">
+        <div class="field"><label for="sim-extra-waste">추가 할증률(%)</label><input id="sim-extra-waste" type="number" step="0.1" value="0"></div>
+        <div class="field"><label for="sim-multiplier">단가 배수</label><input id="sim-multiplier" type="number" step="0.01" min="0" value="1"></div>
+        <div class="field"><label for="sim-trade">대상 공종</label><select id="sim-trade"><option value="">전체 공종</option></select></div>
+        <button id="btn-bom-simulate" class="btn" type="button">시뮬레이션</button>
+      </div>
+      <div id="bom-sim-result" class="muted">조건을 입력하고 실행하세요.</div>
+    </section>
+  </section>
+
+  <!-- 일위대가 -->
+  <section id="tab-unitprice" class="tab-panel" aria-label="일위대가" hidden>
+    <div class="grid-2">
+      <section class="panel card" id="unitprice-list-wrap" aria-labelledby="unitprice-list-title">
+        <div class="toolbar"><h2 id="unitprice-list-title">일위대가 목록</h2><button id="btn-up-add" class="btn btn-primary" type="button">추가</button></div>
+        <div id="unitprice-list"></div>
+      </section>
+      <section class="panel card" aria-labelledby="unitprice-detail-title">
+        <h2 id="unitprice-detail-title">상세</h2>
+        <div id="unitprice-detail"><p class="muted">항목을 선택하세요.</p></div>
+        <form id="up-form">
+          <div class="form-grid">
+            <div class="field"><label for="u-code">코드</label><input id="u-code" type="text" required></div>
+            <div class="field"><label for="u-name">품명</label><input id="u-name" type="text" required></div>
+            <div class="field"><label for="u-trade">공종</label><input id="u-trade" type="text"></div>
+            <div class="field"><label for="u-unit">단위</label><input id="u-unit" type="text"></div>
+            <div class="field"><label for="u-material">재료비(원)</label><input id="u-material" type="number" min="0" step="1" value="0"></div>
+            <div class="field"><label for="u-labor">노무비(원)</label><input id="u-labor" type="number" min="0" step="1" value="0"></div>
+            <div class="field"><label for="u-equipment">장비비(원)</label><input id="u-equipment" type="number" min="0" step="1" value="0"></div>
+            <div class="field"><label for="u-expense">경비(원)</label><input id="u-expense" type="number" min="0" step="1" value="0"></div>
+            <div class="field"><label for="u-overhead">일반관리비율(%)</label><input id="u-overhead" type="number" min="0" step="0.1" value="6"></div>
+            <div class="field"><label for="u-profit">이윤율(%)</label><input id="u-profit" type="number" min="0" step="0.1" value="5"></div>
+          </div>
+          <div class="field"><label for="u-breakdown">품셈 내역(JSON)</label><textarea id="u-breakdown" rows="6" aria-describedby="u-breakdown-error" placeholder="[]"></textarea><p id="u-breakdown-error" class="error" role="alert"></p></div>
+          <div id="u-preview" class="preview num"></div>
+          <div class="actions"><button id="btn-up-save" class="btn btn-primary" type="button">저장</button><button id="btn-up-reset" class="btn" type="button">초기화</button></div>
+        </form>
+      </section>
+    </div>
+  </section>
+
+  <!-- 공정표 -->
+  <section id="tab-schedule" class="tab-panel" aria-label="공정표" hidden>
+    <div class="toolbar">
+      <button id="btn-task-add" class="btn btn-primary" type="button">작업 추가</button>
+      <button id="btn-dep-add" class="btn" type="button">의존성 추가</button>
+      <div id="gantt-legend" aria-label="간트 범례"><span class="legend legend-normal">일반</span><span class="legend legend-critical">크리티컬</span><span class="legend legend-progress">진행률</span><span class="legend legend-milestone">마일스톤</span></div>
+    </div>
+    <div id="schedule-warnings" role="alert"></div>
+    <div id="gantt"><div class="gantt-scroll"></div></div>
+    <div class="table-scroll">
+      <table id="schedule-table">
+        <thead><tr><th>코드</th><th>작업</th><th class="num">기간</th><th class="num">ES</th><th class="num">EF</th><th class="num">LS</th><th class="num">LF</th><th class="num">TF</th><th class="num">FF</th><th>크리티컬</th><th class="num">진행률</th><th>담당</th></tr></thead>
+        <tbody id="schedule-tbody"></tbody>
+      </table>
+    </div>
+    <section class="panel card" aria-labelledby="dep-list-title"><h2 id="dep-list-title">의존성</h2><ul id="dep-list"></ul></section>
+
+    <div id="task-form-wrap" class="form-panel card" hidden>
+      <form id="task-form">
+        <h2>작업</h2>
+        <div class="form-grid">
+          <div class="field"><label for="t-code">코드</label><input id="t-code" type="text" required></div>
+          <div class="field"><label for="t-name">작업명</label><input id="t-name" type="text" required></div>
+          <div class="field"><label for="t-trade">공종</label><input id="t-trade" type="text"></div>
+          <div class="field"><label for="t-duration">기간(작업일)</label><input id="t-duration" type="number" min="1" step="1" value="1"></div>
+          <div class="field"><label for="t-progress">진행률(%)</label><input id="t-progress" type="number" min="0" max="100" step="1" value="0"></div>
+          <div class="field"><label for="t-status">상태</label><select id="t-status"><option value="planned">계획</option><option value="in_progress">진행 중</option><option value="done">완료</option></select></div>
+          <div class="field"><label for="t-assignee">담당</label><input id="t-assignee" type="text"></div>
+        </div>
+        <div class="field"><label for="t-note">비고</label><textarea id="t-note" rows="2"></textarea></div>
+        <div class="actions"><button id="btn-task-save" class="btn btn-primary" type="button">저장</button><button id="btn-task-cancel" class="btn" type="button">취소</button></div>
+      </form>
+    </div>
+
+    <div id="dep-form-wrap" class="form-panel card" hidden>
+      <form id="dep-form">
+        <h2>의존성</h2>
+        <div class="form-grid">
+          <div class="field"><label for="d-pred">선행 작업</label><select id="d-pred"></select></div>
+          <div class="field"><label for="d-succ">후행 작업</label><select id="d-succ"></select></div>
+          <div class="field"><label for="d-type">유형</label><select id="d-type"><option value="FS">FS</option><option value="SS">SS</option><option value="FF">FF</option><option value="SF">SF</option></select></div>
+          <div class="field"><label for="d-lag">지연·선행일(lag)</label><input id="d-lag" type="number" min="-30" max="30" step="1" value="0"></div>
+        </div>
+        <div class="actions"><button id="btn-dep-save" class="btn btn-primary" type="button">저장</button><button id="btn-dep-cancel" class="btn" type="button">취소</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- 변경계약·리스크 -->
+  <section id="tab-vo" class="tab-panel" aria-label="변경계약·리스크" hidden>
+    <section class="panel card" aria-labelledby="vo-summary-title"><h2 id="vo-summary-title">계약 변경 요약</h2><div id="vo-summary"></div></section>
+    <div id="vo-alerts" role="alert"></div>
+    <div class="toolbar"><h2>변경계약(VO)</h2><button id="btn-vo-add" class="btn btn-primary" type="button">VO 추가</button></div>
+    <div id="vo-list"></div>
+
+    <div id="vo-form-wrap" class="form-panel card" hidden>
+      <form id="vo-form">
+        <h2>변경계약</h2>
+        <div class="form-grid">
+          <div class="field"><label for="v-no">VO 번호</label><input id="v-no" type="text" required></div>
+          <div class="field"><label for="v-title">제목</label><input id="v-title" type="text" required></div>
+          <div class="field"><label for="v-reason">사유</label><input id="v-reason" type="text"></div>
+          <div class="field"><label for="v-requested-by">요청자</label><input id="v-requested-by" type="text"></div>
+          <div class="field"><label for="v-status">상태</label><select id="v-status"><option value="submitted">제출</option><option value="approved">승인</option><option value="rejected">거절</option><option value="on_hold">보류</option></select></div>
+          <div class="field"><label for="v-schedule-impact">일정 영향(일)</label><input id="v-schedule-impact" type="number" step="1" value="0"></div>
+          <div class="field"><label for="v-submitted-date">제출일</label><input id="v-submitted-date" type="date"></div>
+          <div class="field"><label for="v-decided-date">결정일</label><input id="v-decided-date" type="date"></div>
+        </div>
+        <div class="field"><label for="v-items">변경 항목(JSON)</label><textarea id="v-items" rows="6" placeholder="[]"></textarea></div>
+        <div id="v-preview" class="preview num"></div>
+        <div class="actions"><button id="btn-vo-save" class="btn btn-primary" type="button">저장</button><button id="btn-vo-cancel" class="btn" type="button">취소</button></div>
+      </form>
+    </div>
+
+    <div class="toolbar"><h2>리스크</h2><button id="btn-risk-add" class="btn btn-primary" type="button">리스크 추가</button><button id="btn-risk-report-refresh" class="btn" type="button">분석 새로고침</button></div>
+    <div class="table-scroll">
+      <table id="risk-table">
+        <thead><tr><th>이름</th><th>분류</th><th>연결 VO</th><th class="num">확률</th><th class="num">원가 영향</th><th class="num">일정 영향</th><th class="num">기대값</th><th>등급</th><th>담당</th></tr></thead>
+        <tbody id="risk-tbody"></tbody>
+      </table>
+    </div>
+
+    <div id="risk-form-wrap" class="form-panel card" hidden>
+      <form id="risk-form">
+        <h2>리스크</h2>
+        <div class="form-grid">
+          <div class="field"><label for="r-name">이름</label><input id="r-name" type="text" required></div>
+          <div class="field"><label for="r-category">분류</label><select id="r-category"><option value="cost">원가</option><option value="schedule">일정</option><option value="quality">품질</option><option value="contract">계약</option><option value="supply">조달</option></select></div>
+          <div class="field"><label for="r-vo">연결 VO</label><input id="r-vo" type="text"></div>
+          <div class="field"><label for="r-probability">확률(0~1)</label><input id="r-probability" type="number" min="0" max="1" step="0.01" value="0"></div>
+          <div class="field"><label for="r-cost-impact">원가 영향(원)</label><input id="r-cost-impact" type="number" step="1" value="0"></div>
+          <div class="field"><label for="r-schedule-impact">일정 영향(일)</label><input id="r-schedule-impact" type="number" step="1" value="0"></div>
+          <div class="field"><label for="r-owner">담당</label><input id="r-owner" type="text"></div>
+          <div class="field"><label for="r-status">상태</label><select id="r-status"><option value="open">열림</option><option value="mitigating">대응 중</option><option value="closed">종료</option></select></div>
+        </div>
+        <div class="field"><label for="r-mitigation">대응 방안</label><textarea id="r-mitigation" rows="2"></textarea></div>
+        <div class="actions"><button id="btn-risk-save" class="btn btn-primary" type="button">저장</button><button id="btn-risk-cancel" class="btn" type="button">취소</button></div>
+      </form>
+    </div>
+
+    <div class="grid-2">
+      <section class="panel card" aria-labelledby="mc-title"><h2 id="mc-title">몬테카를로 분석</h2><div id="mc-result"></div><div id="mc-histogram" aria-label="비용 분포 히스토그램"></div></section>
+      <section class="panel card" aria-labelledby="decision-matrix-title"><h2 id="decision-matrix-title">VO 결정 매트릭스</h2><div id="decision-matrix"></div></section>
+    </div>
+  </section>
+
+  <!-- 발주서·내역서 -->
+  <section id="tab-exports" class="tab-panel" aria-label="발주서·내역서" hidden>
+    <section class="panel card" aria-labelledby="po-form-title">
+      <h2 id="po-form-title">발주서 생성</h2>
+      <form id="po-form">
+        <div class="form-grid">
+          <div class="field"><label for="p-vendor">벤더</label><input id="p-vendor" type="text"></div>
+          <div class="field"><label for="p-due">납기일</label><input id="p-due" type="date"></div>
+          <div class="field"><label for="p-trade">공종</label><input id="p-trade" type="text"></div>
+          <div class="field"><label for="p-note">비고</label><input id="p-note" type="text"></div>
+        </div>
+        <div id="po-form-preview" class="preview muted">포함될 BOM 항목이 여기에 표시됩니다.</div>
+        <div class="actions"><button id="btn-po-create" class="btn btn-primary" type="button">발주서 생성</button></div>
+      </form>
+    </section>
+    <section class="panel card" aria-labelledby="po-suggestions-title"><h2 id="po-suggestions-title">발주 제안</h2><div id="po-suggestions"></div><div id="po-warnings" role="alert"></div></section>
+    <section class="panel card" id="po-list" aria-labelledby="po-list-title">
+      <div class="toolbar"><h2 id="po-list-title">발주서 목록</h2><button id="btn-po-issue" class="btn" type="button">선택 발행</button></div>
+      <div class="table-scroll">
+        <table id="po-table">
+          <thead><tr><th>발주번호</th><th>벤더</th><th>공종</th><th class="num">금액</th><th>납기</th><th>상태</th><th>리드타임 경고</th><th>액션</th></tr></thead>
+          <tbody id="po-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel card" aria-labelledby="export-links-title"><h2 id="export-links-title">내보내기</h2><div id="export-links"></div></section>
+  </section>
+
+  <!-- 데이터 -->
+  <section id="tab-data" class="tab-panel" aria-label="데이터" hidden>
+    <section class="panel card" aria-labelledby="sample-cards-title"><h2 id="sample-cards-title">샘플 프로젝트</h2><div id="sample-cards"></div></section>
+    <section class="panel card" aria-labelledby="import-title">
+      <h2 id="import-title">CSV 가져오기</h2>
+      <div class="form-grid">
+        <div class="field"><label for="import-kind">종류</label><select id="import-kind"><option value="bom">물량 산출(BOM)</option><option value="unit_prices">일위대가</option></select></div>
+        <div class="field"><label for="import-file">CSV 파일</label><input id="import-file" type="file" accept=".csv,text/csv"></div>
+      </div>
+      <div class="field"><label for="import-text">CSV 붙여넣기</label><textarea id="import-text" rows="8" placeholder="헤더를 포함한 CSV를 붙여넣으세요."></textarea></div>
+      <div class="actions"><button id="btn-import" class="btn btn-primary" type="button">가져오기</button></div>
+      <div id="import-result" role="status"></div>
+    </section>
+    <section class="panel card" aria-labelledby="backup-title">
+      <h2 id="backup-title">백업</h2>
+      <div class="toolbar">
+        <button id="btn-backup" class="btn" type="button">백업 내보내기</button>
+        <div class="field"><label for="import-backup-file">백업 파일</label><input id="import-backup-file" type="file" accept=".json,application/json"></div>
+        <button id="btn-import-backup" class="btn" type="button">백업 가져오기</button>
+      </div>
+    </section>
+    <section class="panel card" aria-labelledby="audit-title"><h2 id="audit-title">감사 로그</h2><div id="audit-list"></div></section>
+  </section>
+</main>
+
+<div id="empty-state" hidden>
+  <h1>프로젝트가 없습니다</h1>
+  <p class="muted">샘플 프로젝트를 불러와 견적·공정·변경관리를 바로 확인할 수 있습니다.</p>
+  <button id="btn-empty-load-sample" class="btn btn-primary" type="button">샘플 불러오기</button>
+</div>
+
+<!-- BOM 편집 드로어 -->
+<div id="drawer-backdrop" class="backdrop" hidden></div>
+<aside id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+  <div class="toolbar"><h2 id="drawer-title">물량 항목 편집</h2><button id="btn-close-drawer" class="btn" type="button">닫기</button></div>
+  <form id="bom-form">
+    <div class="form-grid">
+      <div class="field"><label for="f-zone">구역</label><input id="f-zone" type="text"></div>
+      <div class="field"><label for="f-trade">공종</label><input id="f-trade" type="text"></div>
+      <div class="field"><label for="f-code">코드</label><input id="f-code" type="text"></div>
+      <div class="field"><label for="f-name">품명</label><input id="f-name" type="text" required></div>
+      <div class="field"><label for="f-spec">규격</label><input id="f-spec" type="text"></div>
+      <div class="field"><label for="f-unit">단위</label><input id="f-unit" type="text"></div>
+      <div class="field"><label for="f-calc-type">산출 방식</label><select id="f-calc-type"><option value="area">면적</option><option value="length">길이</option><option value="volume">체적</option><option value="count">개수</option><option value="manual">수동</option></select></div>
+      <div class="field"><label for="f-length">길이(mm)</label><input id="f-length" type="number" min="0" step="1" value="0"></div>
+      <div class="field"><label for="f-width">너비(mm)</label><input id="f-width" type="number" min="0" step="1" value="0"></div>
+      <div class="field"><label for="f-height">높이(mm)</label><input id="f-height" type="number" min="0" step="1" value="0"></div>
+      <div class="field"><label for="f-count">개수</label><input id="f-count" type="number" min="0" step="1" value="1"></div>
+      <div class="field"><label for="f-waste">할증률(%)</label><input id="f-waste" type="number" min="0" step="0.1" value="0"></div>
+      <div class="field"><label for="f-unit-price">단가(원)</label><input id="f-unit-price" type="number" min="0" step="1" value="0"></div>
+    </div>
+    <div class="field"><label for="f-note">비고</label><textarea id="f-note" rows="2"></textarea></div>
+    <div id="bom-drawer-preview" class="preview num"></div>
+    <div class="actions">
+      <button id="btn-save-bom" class="btn btn-primary" type="button">저장</button>
+      <button id="btn-delete-bom" class="btn btn-danger" type="button">삭제</button>
+    </div>
+  </form>
+</aside>
+
+<div id="confirm-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title" hidden>
+  <div class="modal-box card">
+    <h2 id="confirm-title">확인</h2>
+    <p id="confirm-message"></p>
+    <div class="actions">
+      <button id="btn-confirm-ok" class="btn btn-primary" type="button">확인</button>
+      <button id="btn-confirm-cancel" class="btn" type="button">취소</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

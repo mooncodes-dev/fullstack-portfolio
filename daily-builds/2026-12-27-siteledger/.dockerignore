@@ -1,0 +1,10 @@
+.git
+shots
+__pycache__
+*.pyc
+*.pyo
+*.db
+*.db-wal
+*.db-shm
+tests
+siteledger-data
