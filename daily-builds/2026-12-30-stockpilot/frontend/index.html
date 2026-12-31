@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StockPilot v1.0.0 — 재고 예측·발주 최적화</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-name">StockPilot</span>
+      <span class="brand-version">v1.0.0</span>
+      <span class="brand-tagline">재고 예측·발주 최적화</span>
+    </div>
+    <div class="topbar-actions">
+      <span id="today-label" class="muted"></span>
+      <button id="theme-toggle" class="btn btn-ghost" type="button">라이트 모드</button>
+    </div>
+  </header>
+
+  <nav id="nav-tabs" class="nav-tabs" role="tablist" aria-label="주요 화면">
+    <button type="button" role="tab" data-tab="overview" class="active" aria-selected="true">개요</button>
+    <button type="button" role="tab" data-tab="forecast" aria-selected="false">수요예측</button>
+    <button type="button" role="tab" data-tab="optimize" aria-selected="false">발주 최적화</button>
+    <button type="button" role="tab" data-tab="abcxyz" aria-selected="false">ABC·XYZ</button>
+    <button type="button" role="tab" data-tab="po" aria-selected="false">발주서(PO)</button>
+    <button type="button" role="tab" data-tab="import" aria-selected="false">데이터 업로드</button>
+    <button type="button" role="tab" data-tab="audit" aria-selected="false">감사 로그</button>
+  </nav>
+
+  <main class="container">
+    <section id="empty-state" class="empty-state">
+      <h2>아직 재고 데이터가 없습니다</h2>
+      <p class="muted">샘플 데이터를 불러오거나 데이터 업로드 탭에서 판매·재고 CSV를 등록하세요.</p>
+      <div class="empty-actions">
+        <button id="btn-empty-load-sample" class="btn btn-primary" type="button">샘플 데이터 불러오기</button>
+        <button id="btn-empty-reset-sample" class="btn btn-ghost" type="button">샘플 재생성</button>
+      </div>
+    </section>
+
+    <div id="view" hidden>
+      <section id="tab-overview" class="tab-panel" role="tabpanel">
+        <div class="panel-header">
+          <h2>개요</h2>
+          <button id="btn-overview-refresh" class="btn btn-ghost btn-sm" type="button">새로고침</button>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi" id="kpi-skus">
+            <div class="kpi-label">등록 SKU</div>
+            <div class="kpi-value num">-</div>
+            <div class="kpi-sub muted"></div>
+          </div>
+          <div class="kpi" id="kpi-stockout">
+            <div class="kpi-label">품절 위험 SKU</div>
+            <div class="kpi-value num">-</div>
+            <div class="kpi-sub muted"></div>
+          </div>
+          <div class="kpi" id="kpi-inventory-value">
+            <div class="kpi-label">재고 자산</div>
+            <div class="kpi-value num">-</div>
+            <div class="kpi-sub muted"></div>
+          </div>
+          <div class="kpi" id="kpi-overstock">
+            <div class="kpi-label">과잉 재고 금액</div>
+            <div class="kpi-value num">-</div>
+            <div class="kpi-sub muted"></div>
+          </div>
+          <div class="kpi" id="kpi-order-value">
+            <div class="kpi-label">발주 제안 금액</div>
+            <div class="kpi-value num">-</div>
+            <div class="kpi-sub muted"></div>
+          </div>
+          <div class="kpi" id="kpi-avg-mape">
+            <div class="kpi-label">평균 MAPE</div>
+            <div class="kpi-value num">-</div>
+            <div class="kpi-sub muted"></div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <section class="panel">
+            <h3>위험 SKU 상위</h3>
+            <div class="table-wrap">
+              <table class="data-table" id="overview-risk-table">
+                <thead>
+                  <tr>
+                    <th scope="col">SKU코드</th>
+                    <th scope="col">상품명</th>
+                    <th scope="col">위험</th>
+                    <th scope="col">재고</th>
+                    <th scope="col">일평균</th>
+                    <th scope="col">D-day</th>
+                    <th scope="col">제안수량</th>
+                  </tr>
+                </thead>
+                <tbody id="overview-risk-tbody"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h3>재고 경보</h3>
+            <ul id="overview-alerts" class="alert-list"></ul>
+          </section>
+        </div>
+
+        <section class="panel">
+          <h3>ABC 분포</h3>
+          <div id="overview-abc-bars" class="bar-list"></div>
+        </section>
+      </section>
+
+      <section id="tab-forecast" class="tab-panel" role="tabpanel" hidden>
+        <div class="panel-header">
+          <h2>수요예측</h2>
+          <a id="btn-export-forecast" class="btn btn-ghost btn-sm" href="/api/export/forecast.csv">예측 CSV</a>
+        </div>
+
+        <div class="controls">
+          <label class="field">예측 기간
+            <select id="select-horizon">
+              <option value="7">7일</option>
+              <option value="14" selected>14일</option>
+              <option value="30">30일</option>
+              <option value="60">60일</option>
+            </select>
+          </label>
+          <label class="field">예측 방식
+            <select id="select-method">
+              <option value="auto" selected>자동 선택</option>
+              <option value="ma">이동평균</option>
+              <option value="ses">지수평활(SES)</option>
+              <option value="holt">홀트 선형</option>
+              <option value="seasonal">계절성(SES×7)</option>
+            </select>
+          </label>
+          <button id="btn-run-forecast" class="btn btn-primary" type="button">예측 실행</button>
+        </div>
+
+        <div id="forecast-summary" class="summary-bar"></div>
+
+        <section class="panel">
+          <div class="table-wrap">
+            <table class="data-table" id="forecast-table">
+              <thead>
+                <tr>
+                  <th scope="col">SKU코드</th>
+                  <th scope="col">상품명</th>
+                  <th scope="col">방식</th>
+                  <th scope="col">일평균</th>
+                  <th scope="col">합계</th>
+                  <th scope="col">시그마</th>
+                  <th scope="col">MAPE</th>
+                  <th scope="col"></th>
+                </tr>
+              </thead>
+              <tbody id="forecast-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <div id="forecast-detail" class="panel forecast-detail">
+          <h3 id="forecast-detail-title">SKU를 선택하세요</h3>
+          <div id="forecast-detail-meta" class="muted"></div>
+          <div class="chart-wrap">
+            <svg id="forecast-chart" viewBox="0 0 720 260" role="img" aria-label="수요예측 차트" preserveAspectRatio="xMidYMid meet"></svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-optimize" class="tab-panel" role="tabpanel" hidden>
+        <div class="panel-header">
+          <h2>발주 최적화</h2>
+          <div class="panel-actions">
+            <button id="btn-run-optimize" class="btn btn-primary" type="button">최적화 실행</button>
+            <button id="btn-generate-po" class="btn btn-ghost" type="button">발주서 초안 생성</button>
+            <a id="btn-export-orders" class="btn btn-ghost btn-sm" href="/api/export/orders.csv">발주 제안 CSV</a>
+            <a id="btn-export-workbook" class="btn btn-ghost btn-sm" href="/api/export/workbook.xlsx">전체 워크북 XLSX</a>
+          </div>
+        </div>
+
+        <div class="controls form-grid">
+          <label class="field">서비스 수준
+            <input id="input-service-level" type="number" min="0.80" max="0.99" step="0.01" value="0.95">
+          </label>
+          <label class="field">검토 주기(일)
+            <input id="input-review-period" type="number" min="1" max="60" step="1" value="7">
+          </label>
+          <label class="field">예측 기간(일)
+            <input id="input-horizon-days" type="number" min="7" max="90" step="1" value="14">
+          </label>
+          <label class="field">목표 보유일(일)
+            <input id="input-target-days" type="number" min="14" max="365" step="1" value="60">
+          </label>
+          <label class="field">보유 비용률
+            <input id="input-holding-rate" type="number" min="0.05" max="1.00" step="0.01" value="0.20">
+          </label>
+          <label class="field">발주 비용(원)
+            <input id="input-order-cost" type="number" min="0" step="1000" value="50000">
+          </label>
+        </div>
+
+        <div id="optimize-summary" class="summary-bar"></div>
+
+        <div class="controls">
+          <label class="field">위험 필터
+            <select id="filter-risk">
+              <option value="ALL" selected>전체</option>
+              <option value="CRITICAL">CRITICAL</option>
+              <option value="HIGH">HIGH</option>
+              <option value="MEDIUM">MEDIUM</option>
+              <option value="OVERSTOCK">OVERSTOCK</option>
+              <option value="LOW">LOW</option>
+              <option value="OK">OK</option>
+            </select>
+          </label>
+        </div>
+
+        <section class="panel">
+          <div class="table-wrap">
+            <table class="data-table" id="optimize-table">
+              <thead>
+                <tr>
+                  <th scope="col">SKU코드</th>
+                  <th scope="col">상품명</th>
+                  <th scope="col">공급사</th>
+                  <th scope="col">리드타임</th>
+                  <th scope="col">재고</th>
+                  <th scope="col">일평균</th>
+                  <th scope="col">안전재고</th>
+                  <th scope="col">재주문점</th>
+                  <th scope="col">EOQ</th>
+                  <th scope="col">제안수량</th>
+                  <th scope="col">제안금액</th>
+                  <th scope="col">품절 D-day</th>
+                  <th scope="col">위험</th>
+                  <th scope="col">사유</th>
+                </tr>
+              </thead>
+              <tbody id="optimize-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>재고 경보 (확인 처리)</h3>
+          <ul id="alert-list" class="alert-list"></ul>
+        </section>
+      </section>
+
+      <section id="tab-abcxyz" class="tab-panel" role="tabpanel" hidden>
+        <div class="panel-header">
+          <h2>ABC·XYZ 분류</h2>
+        </div>
+
+        <div id="abcxyz-summary" class="summary-bar"></div>
+
+        <section class="panel">
+          <h3>ABC × XYZ 매트릭스</h3>
+          <div id="abc-matrix" class="matrix-grid"></div>
+        </section>
+
+        <section class="panel">
+          <div class="table-wrap">
+            <table class="data-table" id="abcxyz-table">
+              <thead>
+                <tr>
+                  <th scope="col">SKU코드</th>
+                  <th scope="col">상품명</th>
+                  <th scope="col">ABC</th>
+                  <th scope="col">XYZ</th>
+                  <th scope="col">CV</th>
+                  <th scope="col">연간매출액(추정)</th>
+                  <th scope="col">비중</th>
+                  <th scope="col">누적비중</th>
+                  <th scope="col">재고일수</th>
+                  <th scope="col">위험</th>
+                </tr>
+              </thead>
+              <tbody id="abcxyz-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section id="tab-po" class="tab-panel" role="tabpanel" hidden>
+        <div class="panel-header">
+          <h2>발주서(PO)</h2>
+          <button id="btn-refresh-po" class="btn btn-ghost btn-sm" type="button">새로고침</button>
+        </div>
+
+        <div id="po-empty" class="empty-inline muted" hidden>발주서가 없습니다. 발주 최적화 탭에서 "발주서 초안 생성"을 실행하세요.</div>
+        <div id="po-list" class="po-list"></div>
+
+        <div id="po-detail" class="panel" hidden>
+          <h3 id="po-detail-title"></h3>
+          <div id="po-detail-meta" class="muted"></div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">SKU코드</th>
+                  <th scope="col">상품명</th>
+                  <th scope="col">수량</th>
+                  <th scope="col">단가</th>
+                  <th scope="col">금액</th>
+                  <th scope="col">사유</th>
+                </tr>
+              </thead>
+              <tbody id="po-detail-items"></tbody>
+            </table>
+          </div>
+          <div id="po-detail-total" class="po-total num"></div>
+        </div>
+      </section>
+
+      <section id="tab-import" class="tab-panel" role="tabpanel" hidden>
+        <div class="panel-header">
+          <h2>데이터 업로드</h2>
+        </div>
+
+        <div class="grid-2">
+          <section class="panel">
+            <h3>판매 이력 CSV</h3>
+            <p class="muted">필수 헤더: 상품코드, 판매일, 수량 (선택: 채널, 매출액, 상품명)</p>
+            <input type="file" id="import-sales-file" accept=".csv,text/csv">
+            <div class="panel-actions">
+              <button id="btn-import-sales" class="btn btn-primary" type="button">판매 CSV 업로드</button>
+              <a id="link-sample-sales" class="btn btn-ghost btn-sm" href="/api/samples/sales.csv">판매 샘플 CSV</a>
+            </div>
+            <div id="import-sales-result" class="import-result"></div>
+          </section>
+
+          <section class="panel">
+            <h3>재고 스냅샷 CSV</h3>
+            <p class="muted">필수 헤더: 상품코드, 재고수량 (선택: 창고, 입고예정, 기준일)</p>
+            <input type="file" id="import-inventory-file" accept=".csv,text/csv">
+            <div class="panel-actions">
+              <button id="btn-import-inventory" class="btn btn-primary" type="button">재고 CSV 업로드</button>
+              <a id="link-sample-inventory" class="btn btn-ghost btn-sm" href="/api/samples/inventory.csv">재고 샘플 CSV</a>
+            </div>
+            <div id="import-inventory-result" class="import-result"></div>
+          </section>
+        </div>
+
+        <div id="import-guide" class="panel guide">
+          <h3>업로드 안내</h3>
+          <ul>
+            <li>판매 CSV 필수 헤더는 상품코드, 판매일, 수량이며 채널, 매출액, 상품명은 선택 항목입니다.</li>
+            <li>재고 CSV 필수 헤더는 상품코드, 재고수량이며 창고, 입고예정, 기준일은 선택 항목입니다.</li>
+            <li>UTF-8 및 CP949 인코딩을 지원합니다.</li>
+            <li>영문 헤더와 계약된 헤더 별칭을 사용할 수 있습니다.</li>
+            <li>CSV 수식 인젝션 방어 처리가 적용되며 최대 20,000행까지 처리합니다.</li>
+          </ul>
+        </div>
+
+        <div class="danger-zone">
+          <button id="btn-reset-sample" class="btn btn-danger" type="button">전체 초기화 후 샘플 재생성</button>
+        </div>
+      </section>
+
+      <section id="tab-audit" class="tab-panel" role="tabpanel" hidden>
+        <div class="panel-header">
+          <h2>감사 로그</h2>
+          <button id="btn-refresh-audit" class="btn btn-ghost btn-sm" type="button">새로고침</button>
+        </div>
+
+        <section class="panel">
+          <div class="table-wrap">
+            <table class="data-table" id="audit-table">
+              <thead>
+                <tr>
+                  <th scope="col">시각</th>
+                  <th scope="col">actor</th>
+                  <th scope="col">action</th>
+                  <th scope="col">entity</th>
+                  <th scope="col">entity_id</th>
+                  <th scope="col">detail</th>
+                </tr>
+              </thead>
+              <tbody id="audit-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <div id="confirm-modal" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true">
+      <p id="confirm-message"></p>
+      <div class="modal-actions">
+        <button id="btn-confirm-cancel" class="btn btn-ghost" type="button">취소</button>
+        <button id="btn-confirm-ok" class="btn btn-primary" type="button">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <noscript>StockPilot을 사용하려면 브라우저에서 JavaScript를 활성화하세요.</noscript>
+  <script src="/app.js"></script>
+</body>
+</html>

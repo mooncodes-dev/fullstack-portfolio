@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+*.db*
+shots
+tests
+.git
+.venv
+*.log
