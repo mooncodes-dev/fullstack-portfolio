@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChurnGuard — B2B SaaS 리텐션 콘솔</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">ChurnGuard</span>
+      <span id="app-version" class="badge badge-version">v1.0.0</span>
+      <span class="brand-sub">B2B SaaS 리텐션 콘솔</span>
+    </div>
+    <div class="topbar-actions">
+      <span id="today-label" class="today-label">기준일 —</span>
+      <button type="button" id="btn-open-report" class="btn btn-ghost">경영 리포트</button>
+      <button type="button" id="btn-download-workbook" class="btn btn-ghost">워크북 XLSX</button>
+      <button type="button" id="theme-toggle" class="btn btn-ghost">라이트 모드</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- 빈 상태: 데이터가 없을 때만 표시 -->
+    <section id="empty-state" class="empty-state" hidden>
+      <h1>아직 분석할 고객 데이터가 없습니다</h1>
+      <p>CSV 파일로 고객·사용량·송장 데이터를 업로드하거나, 샘플 데이터로 콘솔을 먼저 확인해 보세요.</p>
+      <div class="empty-actions">
+        <button type="button" id="btn-empty-load-sample" class="btn btn-primary">샘플 데이터 불러오기</button>
+        <button type="button" id="btn-empty-reset-sample" class="btn btn-ghost">샘플 새로 생성</button>
+      </div>
+    </section>
+
+    <!-- 앱 영역: 데이터가 준비되면 표시 -->
+    <div id="view" hidden>
+      <nav id="nav-tabs" class="tabs" role="tablist" aria-label="주요 화면">
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="overview">개요</button>
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="health">고객 헬스스코어</button>
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="cohort">코호트 리텐션</button>
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="signals">이탈 시그널·위험군</button>
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="playbook">리텐션 플레이북</button>
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="import">데이터 업로드</button>
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="audit">감사 로그</button>
+      </nav>
+
+      <!-- 개요 -->
+      <section id="tab-overview" class="tab-panel" role="tabpanel">
+        <div class="section-head">
+          <div>
+            <h1>개요</h1>
+            <p class="section-desc">고객 포트폴리오의 리텐션 현황을 한눈에 확인합니다.</p>
+          </div>
+          <button type="button" id="btn-overview-refresh" class="btn btn-ghost btn-sm">새로고침</button>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card" id="kpi-accounts"><div class="kpi-label">활성 고객</div><div class="kpi-value">—</div><div class="kpi-sub">—</div></div>
+          <div class="kpi-card" id="kpi-mrr"><div class="kpi-label">총 MRR</div><div class="kpi-value">—</div><div class="kpi-sub">—</div></div>
+          <div class="kpi-card" id="kpi-avg-health"><div class="kpi-label">평균 헬스스코어</div><div class="kpi-value">—</div><div class="kpi-sub">—</div></div>
+          <div class="kpi-card" id="kpi-risk-mrr"><div class="kpi-label">위험 MRR</div><div class="kpi-value">—</div><div class="kpi-sub">—</div></div>
+          <div class="kpi-card" id="kpi-signals"><div class="kpi-label">미해결 시그널</div><div class="kpi-value">—</div><div class="kpi-sub">—</div></div>
+          <div class="kpi-card" id="kpi-runs"><div class="kpi-label">진행 중 플레이북</div><div class="kpi-value">—</div><div class="kpi-sub">—</div></div>
+        </div>
+
+        <div class="grid-2">
+          <section class="panel">
+            <h2>헬스 등급 분포</h2>
+            <div id="health-distribution" class="dist-list"></div>
+          </section>
+          <section class="panel">
+            <h2>월별 코호트 평균 리텐션</h2>
+            <svg id="overview-cohort-chart" class="chart" viewBox="0 0 640 220" role="img" aria-label="월별 코호트 평균 리텐션"></svg>
+            <p class="hint">P0는 가입 월, P1부터 1개월 후 리텐션입니다.</p>
+          </section>
+        </div>
+
+        <div class="grid-2">
+          <section class="panel">
+            <h2>위험 고객 상위</h2>
+            <div class="table-wrap">
+              <table class="table" id="overview-top-risks">
+                <thead>
+                  <tr><th>고객</th><th>등급</th><th class="num">위험점수</th><th class="num">헬스스코어</th><th class="num">시그널</th><th class="num">MRR</th><th>갱신일</th></tr>
+                </thead>
+                <tbody id="overview-risk-tbody"></tbody>
+              </table>
+            </div>
+          </section>
+          <section class="panel">
+            <h2>주요 이탈 시그널</h2>
+            <ul id="overview-signals-list" class="signal-list"></ul>
+          </section>
+        </div>
+
+        <section class="panel">
+          <h2>플레이북 진행 현황</h2>
+          <div id="overview-runs-summary" class="chip-row"></div>
+        </section>
+      </section>
+
+      <!-- 고객 헬스스코어 -->
+      <section id="tab-health" class="tab-panel" role="tabpanel" hidden>
+        <div class="section-head">
+          <div>
+            <h1>고객 헬스스코어</h1>
+            <p class="section-desc">사용·좌석·결제·지원·온보딩 지표를 종합한 고객 건강도를 확인합니다.</p>
+          </div>
+          <a id="btn-health-export" class="btn btn-ghost btn-sm" href="/api/export/accounts.csv" download>CSV 내보내기</a>
+        </div>
+
+        <div class="filter-bar">
+          <label class="field"><span>검색</span><input type="search" id="health-search" placeholder="고객명 또는 계정코드" autocomplete="off"></label>
+          <label class="field"><span>등급</span>
+            <select id="filter-grade">
+              <option value="">전체</option>
+              <option value="HEALTHY">건강</option>
+              <option value="WATCH">관찰</option>
+              <option value="AT_RISK">위험</option>
+              <option value="CRITICAL">심각</option>
+            </select>
+          </label>
+          <label class="field"><span>세그먼트</span>
+            <select id="filter-segment">
+              <option value="">전체</option>
+              <option value="SMB">SMB</option>
+              <option value="Mid-Market">Mid-Market</option>
+              <option value="Enterprise">Enterprise</option>
+            </select>
+          </label>
+          <label class="field"><span>플랜</span>
+            <select id="filter-plan">
+              <option value="">전체</option>
+              <option value="Starter">Starter</option>
+              <option value="Growth">Growth</option>
+              <option value="Scale">Scale</option>
+              <option value="Enterprise">Enterprise</option>
+            </select>
+          </label>
+          <label class="field"><span>정렬</span>
+            <select id="health-sort">
+              <option value="health_asc">헬스 낮은 순</option>
+              <option value="health_desc">헬스 높은 순</option>
+              <option value="mrr_desc">MRR 높은 순</option>
+              <option value="mrr_asc">MRR 낮은 순</option>
+              <option value="name">고객명 순</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="health-summary" class="chip-row"></div>
+
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>고객</th><th>세그먼트/플랜</th><th class="num">MRR</th><th class="num">헬스스코어</th>
+                <th>등급</th><th class="num">사용률</th><th class="num">좌석</th><th class="num">결제</th>
+                <th class="num">티켓</th><th class="num">온보딩</th><th>RFM</th><th>갱신일</th>
+              </tr>
+            </thead>
+            <tbody id="health-tbody"></tbody>
+          </table>
+        </div>
+
+        <!-- 계정 상세 -->
+        <aside id="account-detail" class="detail-panel" hidden>
+          <div class="detail-head">
+            <div>
+              <h2 id="detail-title">—</h2>
+              <p id="detail-meta" class="detail-meta"></p>
+            </div>
+            <div class="detail-actions">
+              <a id="detail-report-link" class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener">계정 리포트</a>
+              <button type="button" id="detail-close" class="btn btn-ghost btn-sm">닫기</button>
+            </div>
+          </div>
+
+          <div class="detail-grid">
+            <section class="panel">
+              <h3>헬스스코어 구성</h3>
+              <div id="detail-components" class="comp-list"></div>
+              <div id="detail-rfm" class="rfm-box"></div>
+            </section>
+            <section class="panel">
+              <h3>180일 사용 추이</h3>
+              <svg id="detail-usage-chart" class="chart" viewBox="0 0 640 200" role="img" aria-label="180일 사용 추이"></svg>
+            </section>
+          </div>
+
+          <div class="detail-grid">
+            <section class="panel">
+              <h3>이탈 시그널</h3>
+              <ul id="detail-signals" class="signal-list"></ul>
+            </section>
+            <section class="panel">
+              <h3>온보딩 마일스톤</h3>
+              <ul id="detail-milestones" class="milestone-list"></ul>
+            </section>
+          </div>
+
+          <div class="detail-grid">
+            <section class="panel">
+              <h3>최근 송장</h3>
+              <div class="table-wrap">
+                <table class="table">
+                  <thead><tr><th>청구번호</th><th>청구일</th><th>납기일</th><th class="num">금액</th><th>상태</th></tr></thead>
+                  <tbody id="detail-invoices"></tbody>
+                </table>
+              </div>
+            </section>
+            <section class="panel">
+              <h3>지원 티켓</h3>
+              <div class="table-wrap">
+                <table class="table">
+                  <thead><tr><th>티켓</th><th>제목</th><th>우선순위</th><th>상태</th><th class="num">CSAT</th></tr></thead>
+                  <tbody id="detail-tickets"></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>플레이북 실행</h3>
+            <ul id="detail-runs" class="run-list"></ul>
+          </section>
+        </aside>
+      </section>
+
+      <!-- 코호트 리텐션 -->
+      <section id="tab-cohort" class="tab-panel" role="tabpanel" hidden>
+        <div class="section-head">
+          <div>
+            <h1>코호트 리텐션</h1>
+            <p class="section-desc">가입 시점별 고객군이 기간이 지날수록 얼마나 남아 있는지 확인합니다.</p>
+          </div>
+          <div class="section-actions">
+            <div class="segmented">
+              <button type="button" id="cohort-kind-monthly" class="seg-btn active">월별</button>
+              <button type="button" id="cohort-kind-weekly" class="seg-btn">주별</button>
+            </div>
+            <a id="btn-cohort-export" class="btn btn-ghost btn-sm" href="/api/export/cohorts_monthly.csv" download>CSV 내보내기</a>
+          </div>
+        </div>
+
+        <div id="cohort-summary" class="chip-row"></div>
+
+        <div class="table-wrap">
+          <table id="cohort-table" class="table cohort-table">
+            <thead>
+              <tr>
+                <th>코호트</th><th class="num">규모</th>
+                <th class="num period-col">P0</th><th class="num period-col">P1</th><th class="num period-col">P2</th>
+                <th class="num period-col">P3</th><th class="num period-col">P4</th><th class="num period-col">P5</th>
+                <th class="num period-col">P6</th><th class="num period-col">P7</th><th class="num period-col">P8</th>
+                <th class="num period-col">P9</th><th class="num period-col">P10</th><th class="num period-col">P11</th>
+              </tr>
+            </thead>
+            <tbody id="cohort-tbody"></tbody>
+            <tfoot><tr id="cohort-averages"></tr></tfoot>
+          </table>
+        </div>
+
+        <section class="panel">
+          <h2>평균 리텐션 곡선</h2>
+          <svg id="cohort-chart" class="chart" viewBox="0 0 640 240" role="img" aria-label="평균 리텐션 곡선"></svg>
+        </section>
+      </section>
+
+      <!-- 이탈 시그널·위험군 -->
+      <section id="tab-signals" class="tab-panel" role="tabpanel" hidden>
+        <div class="section-head">
+          <div>
+            <h1>이탈 시그널·위험군</h1>
+            <p class="section-desc">사용 급감, 좌석 감소, 결제 지연 등 이탈 징후를 감지해 위험군을 추립니다.</p>
+          </div>
+          <button type="button" id="btn-run-signals" class="btn btn-primary btn-sm">시그널 분석 실행</button>
+        </div>
+
+        <div id="signals-summary" class="sev-grid"></div>
+
+        <section class="panel">
+          <h2>위험군 계정</h2>
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr><th>고객</th><th>위험등급</th><th class="num">위험점수</th><th class="num">헬스스코어</th><th class="num">시그널</th><th class="num">MRR</th><th>갱신일</th></tr>
+              </thead>
+              <tbody id="risk-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>감지된 시그널</h2>
+            <label class="field inline"><span>심각도</span>
+              <select id="signals-filter-severity">
+                <option value="">전체</option>
+                <option value="CRITICAL">CRITICAL</option>
+                <option value="HIGH">HIGH</option>
+                <option value="MEDIUM">MEDIUM</option>
+                <option value="LOW">LOW</option>
+              </select>
+            </label>
+            <a id="btn-signals-export" class="btn btn-ghost btn-sm" href="/api/export/signals.csv" download>CSV 내보내기</a>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr><th>시그널</th><th>심각도</th><th>고객</th><th>상세</th><th>값/임계</th><th>감지시각</th><th>확인</th></tr>
+              </thead>
+              <tbody id="signals-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <!-- 리텐션 플레이북 -->
+      <section id="tab-playbook" class="tab-panel" role="tabpanel" hidden>
+        <div class="section-head">
+          <div>
+            <h1>리텐션 플레이북</h1>
+            <p class="section-desc">위험 시그널에 맞는 개입 플레이북을 자동 배정하고 진행 상태를 관리합니다.</p>
+          </div>
+          <button type="button" id="btn-auto-assign" class="btn btn-primary btn-sm">플레이북 자동 배정</button>
+        </div>
+
+        <section class="panel">
+          <h2>플레이북 템플릿</h2>
+          <div id="playbook-templates" class="pb-grid"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>플레이북 실행</h2>
+            <label class="field inline"><span>상태</span>
+              <select id="runs-filter-status">
+                <option value="">전체</option>
+                <option value="open">대기</option>
+                <option value="in_progress">진행 중</option>
+                <option value="waiting">보류</option>
+                <option value="done">완료</option>
+                <option value="dismissed">해제</option>
+              </select>
+            </label>
+            <a class="btn btn-ghost btn-sm" href="/api/export/playbook_runs.csv" download>CSV</a>
+            <a class="btn btn-ghost btn-sm" href="/api/export/runs.xlsx" download>XLSX</a>
+          </div>
+          <div id="runs-summary" class="chip-row"></div>
+          <div id="runs-list" class="run-grid"></div>
+        </section>
+
+        <!-- 플레이북 실행 상세 -->
+        <aside id="run-detail" class="detail-panel" hidden>
+          <div class="detail-head">
+            <h2 id="run-detail-title">—</h2>
+            <button type="button" id="btn-run-close" class="btn btn-ghost btn-sm">닫기</button>
+          </div>
+          <p id="run-detail-meta" class="detail-meta"></p>
+          <p id="run-detail-note" class="run-note"></p>
+          <h3>활동 기록</h3>
+          <ol id="run-activity-list" class="activity-list"></ol>
+        </aside>
+      </section>
+
+      <!-- 데이터 업로드 -->
+      <section id="tab-import" class="tab-panel" role="tabpanel" hidden>
+        <div class="section-head">
+          <div>
+            <h1>데이터 업로드</h1>
+            <p class="section-desc">CSV는 UTF-8 또는 CP949 인코딩을 지원하고, 한국어·영어 헤더를 자동으로 매핑합니다. 파일당 최대 20,000행까지 업로드할 수 있습니다.</p>
+          </div>
+        </div>
+
+        <section class="panel">
+          <h2>샘플 파일</h2>
+          <p class="hint">헤더 형식을 확인할 수 있도록 샘플 CSV를 내려받아 수정한 뒤 업로드하세요.</p>
+          <div class="sample-links">
+            <a href="/api/samples/accounts.csv" download>계정 샘플 CSV</a>
+            <a href="/api/samples/usage.csv" download>사용량 샘플 CSV</a>
+            <a href="/api/samples/invoices.csv" download>송장 샘플 CSV</a>
+            <button type="button" id="btn-reset-sample" class="btn btn-ghost btn-sm">샘플 새로 생성</button>
+          </div>
+        </section>
+
+        <div class="import-grid">
+          <div class="import-card">
+            <h3>고객 계정</h3>
+            <p class="hint">필수: 고객명 · 별칭: 계정코드/고객명/플랜/MRR/계약좌석/가입일/갱신일</p>
+            <label class="file-field"><span>CSV 파일</span><input type="file" id="file-accounts" accept=".csv,text/csv"></label>
+            <button type="button" id="btn-upload-accounts" class="btn btn-sm">업로드</button>
+          </div>
+          <div class="import-card">
+            <h3>사용량</h3>
+            <p class="hint">필수: 계정코드, 날짜 · 별칭: 활성좌석/활성사용자/로그인/핵심기능사용</p>
+            <label class="file-field"><span>CSV 파일</span><input type="file" id="file-usage" accept=".csv,text/csv"></label>
+            <button type="button" id="btn-upload-usage" class="btn btn-sm">업로드</button>
+          </div>
+          <div class="import-card">
+            <h3>송장</h3>
+            <p class="hint">필수: 계정코드, 청구번호 · 별칭: 청구일/납기일/금액/상태/결제일</p>
+            <label class="file-field"><span>CSV 파일</span><input type="file" id="file-invoices" accept=".csv,text/csv"></label>
+            <button type="button" id="btn-upload-invoices" class="btn btn-sm">업로드</button>
+          </div>
+          <div class="import-card">
+            <h3>지원 티켓</h3>
+            <p class="hint">필수: 계정코드, 티켓번호 · 별칭: 제목/우선순위/상태/CSAT/생성일</p>
+            <label class="file-field"><span>CSV 파일</span><input type="file" id="file-tickets" accept=".csv,text/csv"></label>
+            <button type="button" id="btn-upload-tickets" class="btn btn-sm">업로드</button>
+          </div>
+          <div class="import-card">
+            <h3>온보딩 마일스톤</h3>
+            <p class="hint">필수: 계정코드, 마일스톤 · 별칭: 단계/목표일/완료일/상태</p>
+            <label class="file-field"><span>CSV 파일</span><input type="file" id="file-milestones" accept=".csv,text/csv"></label>
+            <button type="button" id="btn-upload-milestones" class="btn btn-sm">업로드</button>
+          </div>
+          <div class="import-card">
+            <h3>사용자·챔피언</h3>
+            <p class="hint">필수: 계정코드, 이름 · 별칭: 이메일/역할/챔피언여부/최근활동일</p>
+            <label class="file-field"><span>CSV 파일</span><input type="file" id="file-users" accept=".csv,text/csv"></label>
+            <button type="button" id="btn-upload-users" class="btn btn-sm">업로드</button>
+          </div>
+        </div>
+
+        <section class="panel">
+          <h2>업로드 결과</h2>
+          <div id="import-result" class="import-result">
+            <p class="hint">아직 업로드 결과가 없습니다.</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- 감사 로그 -->
+      <section id="tab-audit" class="tab-panel" role="tabpanel" hidden>
+        <div class="section-head">
+          <div>
+            <h1>감사 로그</h1>
+            <p class="section-desc">데이터 변경과 주요 실행 이력을 시간순으로 확인합니다.</p>
+          </div>
+          <div class="section-actions">
+            <label class="field inline"><span>표시 건수</span>
+              <select id="audit-limit">
+                <option value="50">50</option>
+                <option value="100" selected>100</option>
+                <option value="200">200</option>
+              </select>
+            </label>
+            <button type="button" id="btn-audit-refresh" class="btn btn-ghost btn-sm">새로고침</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr><th>시각</th><th>actor</th><th>action</th><th>entity</th><th>entity_id</th><th>detail</th></tr>
+            </thead>
+            <tbody id="audit-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <div id="confirm-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title" hidden>
+    <div class="modal-card">
+      <h2 id="confirm-title">확인</h2>
+      <p id="confirm-message"></p>
+      <div class="modal-actions">
+        <button type="button" id="btn-confirm-cancel" class="btn btn-ghost">취소</button>
+        <button type="button" id="btn-confirm-ok" class="btn btn-primary">확인</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
