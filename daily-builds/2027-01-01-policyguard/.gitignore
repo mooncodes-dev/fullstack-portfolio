@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+policyguard.db
+policyguard.db-shm
+policyguard.db-wal
+uploads/
+shots/
+.venv/
+venv/
+*.log
+.DS_Store

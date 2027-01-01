@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>PolicyGuard v1.0.0 — 개인정보처리방침·내부 규정 감사 스튜디오</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">PolicyGuard</span>
+      <span class="brand-version">v1.0.0</span>
+    </div>
+    <span id="company-name" class="company-name"></span>
+    <div class="topbar-actions">
+      <button id="btn-run-analysis" class="btn btn-primary" type="button">분석 실행</button>
+      <button id="btn-load-sample" class="btn" type="button">샘플 불러오기</button>
+      <span class="divider" aria-hidden="true"></span>
+      <button id="btn-export-csv" class="btn" type="button">CSV</button>
+      <button id="btn-export-xlsx" class="btn" type="button">XLSX</button>
+      <button id="btn-export-html" class="btn" type="button">HTML 리포트</button>
+      <button id="theme-toggle" class="btn btn-icon" type="button" aria-label="테마 전환"><span id="theme-label">라이트</span></button>
+    </div>
+  </header>
+  <nav id="tabs" class="tabs" aria-label="주요 메뉴">
+    <button class="tab-btn is-active" type="button" data-tab="overview" aria-current="page">개요</button>
+    <button class="tab-btn" type="button" data-tab="documents">문서·조항</button>
+    <button class="tab-btn" type="button" data-tab="conflicts">충돌 탐지</button>
+    <button class="tab-btn" type="button" data-tab="amendments">개정안 diff</button>
+    <button class="tab-btn" type="button" data-tab="checklist">체크리스트</button>
+    <button class="tab-btn" type="button" data-tab="evidence">증빙 관리</button>
+    <button class="tab-btn" type="button" data-tab="audit">감사 로그</button>
+  </nav>
+  <main id="view" class="view" hidden></main>
+  <section id="empty-state" class="empty-state">
+    <h1>아직 불러온 문서가 없습니다</h1>
+    <p>샘플 데이터를 불러와 문서·조항, 충돌 탐지, 체크리스트, 증빙 관리 기능을 확인할 수 있습니다. 실제 문서를 사용할 경우 내부 정책에 따라 검토한 뒤 등록해 주세요.</p>
+    <button id="btn-empty-load-sample" class="btn btn-primary" type="button">샘플 데이터 불러오기</button>
+  </section>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <footer class="footer">PolicyGuard v1.0.0 · 로컬 실행형 컴플라이언스 감사 스튜디오 · 본 도구의 결과는 자동 점검으로 법적 자문을 대체하지 않습니다.</footer>
+</body>
+</html>
